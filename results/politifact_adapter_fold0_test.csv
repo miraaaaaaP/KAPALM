@@ -1,0 +1,2 @@
+dataset,fold,best_epoch,val_f1_fake,f1_fake,macro_f1,accuracy,checkpoint
+politifact,0,1,0.782608695652174,0.7741935483870968,0.3870967741935484,0.631578947368421,/content/drive/MyDrive/kapalm/results/politifact_adapter_fold0_best.pt

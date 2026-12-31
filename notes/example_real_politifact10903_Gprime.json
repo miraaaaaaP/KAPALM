@@ -1,0 +1,358 @@
+{
+ "article_id": "real_politifact10903",
+ "label": "real",
+ "nodes": [
+  {
+   "id": 0,
+   "qid": "INTERACTION",
+   "name": "INTERACTION",
+   "type": "interaction"
+  },
+  {
+   "id": 1,
+   "qid": "Q191",
+   "name": "Estonia",
+   "type": "entity"
+  },
+  {
+   "id": 2,
+   "qid": "Q8268",
+   "name": "Eurozone",
+   "type": "entity"
+  },
+  {
+   "id": 3,
+   "qid": "Q220849",
+   "name": "Digital signature",
+   "type": "entity"
+  },
+  {
+   "id": 4,
+   "qid": "Q217197",
+   "name": "European debt crisis",
+   "type": "entity"
+  },
+  {
+   "id": 5,
+   "qid": "Q211017",
+   "name": "E-government",
+   "type": "entity"
+  },
+  {
+   "id": 6,
+   "qid": "Q173302",
+   "name": "Estonians",
+   "type": "entity"
+  },
+  {
+   "id": 7,
+   "qid": "Q565",
+   "name": "Wikimedia Commons",
+   "type": "entity"
+  },
+  {
+   "id": 8,
+   "qid": "Q179222",
+   "name": "Income tax",
+   "type": "entity"
+  },
+  {
+   "id": 9,
+   "qid": "Q159579",
+   "name": "Excise",
+   "type": "entity"
+  },
+  {
+   "id": 10,
+   "qid": "Q6173448",
+   "name": "Wikipedia:Vital articles/Level/4",
+   "type": "neighbour"
+  },
+  {
+   "id": 11,
+   "qid": "Q867541",
+   "name": "Encyclopædia Britannica 11th edition",
+   "type": "neighbour"
+  },
+  {
+   "id": 12,
+   "qid": "Q211",
+   "name": "Latvia",
+   "type": "neighbour"
+  },
+  {
+   "id": 13,
+   "qid": "Q9072",
+   "name": "Estonian",
+   "type": "neighbour"
+  },
+  {
+   "id": 14,
+   "qid": "Q30",
+   "name": "United States",
+   "type": "neighbour"
+  },
+  {
+   "id": 15,
+   "qid": "Q33",
+   "name": "Finland",
+   "type": "neighbour"
+  },
+  {
+   "id": 16,
+   "qid": "Q38",
+   "name": "Italy",
+   "type": "neighbour"
+  },
+  {
+   "id": 17,
+   "qid": "Q41",
+   "name": "Greece",
+   "type": "neighbour"
+  },
+  {
+   "id": 18,
+   "qid": "Q183",
+   "name": "Germany",
+   "type": "neighbour"
+  },
+  {
+   "id": 19,
+   "qid": "Q219",
+   "name": "Bulgaria",
+   "type": "neighbour"
+  },
+  {
+   "id": 20,
+   "qid": "Q458",
+   "name": "European Union",
+   "type": "neighbour"
+  },
+  {
+   "id": 21,
+   "qid": "Q4916",
+   "name": "Euro",
+   "type": "neighbour"
+  },
+  {
+   "id": 22,
+   "qid": "Q15987490",
+   "name": "1922 Encyclopædia Britannica",
+   "type": "neighbour"
+  },
+  {
+   "id": 23,
+   "qid": "Q19219752",
+   "name": "Meyers Konversations-Lexikon, 4th edition (1885–1890)",
+   "type": "neighbour"
+  },
+  {
+   "id": 24,
+   "qid": "Q57005414",
+   "name": "Eesti 1000",
+   "type": "neighbour"
+  },
+  {
+   "id": 25,
+   "qid": "Q1072012",
+   "name": "internationality",
+   "type": "neighbour"
+  },
+  {
+   "id": 26,
+   "qid": "Q130109687",
+   "name": "type of tax",
+   "type": "neighbour"
+  }
+ ],
+ "edges": [
+  [
+   0,
+   1
+  ],
+  [
+   0,
+   2
+  ],
+  [
+   0,
+   3
+  ],
+  [
+   0,
+   4
+  ],
+  [
+   0,
+   5
+  ],
+  [
+   0,
+   6
+  ],
+  [
+   0,
+   7
+  ],
+  [
+   0,
+   8
+  ],
+  [
+   0,
+   9
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   10
+  ],
+  [
+   1,
+   11
+  ],
+  [
+   1,
+   12
+  ],
+  [
+   1,
+   13
+  ],
+  [
+   1,
+   14
+  ],
+  [
+   1,
+   15
+  ],
+  [
+   1,
+   16
+  ],
+  [
+   1,
+   17
+  ],
+  [
+   1,
+   18
+  ],
+  [
+   1,
+   19
+  ],
+  [
+   1,
+   20
+  ],
+  [
+   1,
+   21
+  ],
+  [
+   1,
+   22
+  ],
+  [
+   1,
+   23
+  ],
+  [
+   1,
+   24
+  ],
+  [
+   2,
+   12
+  ],
+  [
+   2,
+   15
+  ],
+  [
+   2,
+   16
+  ],
+  [
+   2,
+   17
+  ],
+  [
+   2,
+   18
+  ],
+  [
+   2,
+   19
+  ],
+  [
+   2,
+   21
+  ],
+  [
+   4,
+   10
+  ],
+  [
+   4,
+   20
+  ],
+  [
+   4,
+   25
+  ],
+  [
+   5,
+   10
+  ],
+  [
+   6,
+   13
+  ],
+  [
+   6,
+   23
+  ],
+  [
+   6,
+   24
+  ],
+  [
+   7,
+   14
+  ],
+  [
+   7,
+   25
+  ],
+  [
+   8,
+   10
+  ],
+  [
+   8,
+   11
+  ],
+  [
+   8,
+   22
+  ],
+  [
+   8,
+   26
+  ],
+  [
+   9,
+   11
+  ],
+  [
+   9,
+   26
+  ]
+ ]
+}

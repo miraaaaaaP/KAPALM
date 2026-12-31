@@ -1,0 +1,252 @@
+{
+ "article_id": "fake_gossipcop-8542451981",
+ "label": "fake",
+ "nodes": [
+  {
+   "id": 0,
+   "qid": "INTERACTION",
+   "name": "INTERACTION",
+   "type": "interaction"
+  },
+  {
+   "id": 1,
+   "qid": "Q212064",
+   "name": "Channing Tatum",
+   "type": "entity"
+  },
+  {
+   "id": 2,
+   "qid": "Q232708",
+   "name": "Jenna Dewan",
+   "type": "entity"
+  },
+  {
+   "id": 3,
+   "qid": "Q536811",
+   "name": "Dance Flick",
+   "type": "entity"
+  },
+  {
+   "id": 4,
+   "qid": "Q577034",
+   "name": "Laconic phrase",
+   "type": "entity"
+  },
+  {
+   "id": 5,
+   "qid": "Q957076",
+   "name": "The World of Null-A",
+   "type": "entity"
+  },
+  {
+   "id": 6,
+   "qid": "Q209330",
+   "name": "Instagram",
+   "type": "entity"
+  },
+  {
+   "id": 7,
+   "qid": "Q19840926",
+   "name": "Tie the Knot (TV series)",
+   "type": "entity"
+  },
+  {
+   "id": 8,
+   "qid": "Q8030918",
+   "name": "Women's Health (magazine)",
+   "type": "entity"
+  },
+  {
+   "id": 9,
+   "qid": "Q30",
+   "name": "United States",
+   "type": "neighbour"
+  },
+  {
+   "id": 10,
+   "qid": "Q1860",
+   "name": "English language",
+   "type": "neighbour"
+  },
+  {
+   "id": 11,
+   "qid": "Q5",
+   "name": "Human",
+   "type": "neighbour"
+  },
+  {
+   "id": 12,
+   "qid": "Q33999",
+   "name": "Actor",
+   "type": "neighbour"
+  },
+  {
+   "id": 13,
+   "qid": "Q3282637",
+   "name": "Film producer",
+   "type": "neighbour"
+  },
+  {
+   "id": 14,
+   "qid": "Q5716684",
+   "name": "dancer",
+   "type": "neighbour"
+  },
+  {
+   "id": 15,
+   "qid": "Q10798782",
+   "name": "television actor",
+   "type": "neighbour"
+  },
+  {
+   "id": 16,
+   "qid": "Q10800557",
+   "name": "film actor",
+   "type": "neighbour"
+  },
+  {
+   "id": 17,
+   "qid": "Q35127",
+   "name": "website",
+   "type": "neighbour"
+  }
+ ],
+ "edges": [
+  [
+   0,
+   1
+  ],
+  [
+   0,
+   2
+  ],
+  [
+   0,
+   3
+  ],
+  [
+   0,
+   4
+  ],
+  [
+   0,
+   5
+  ],
+  [
+   0,
+   6
+  ],
+  [
+   0,
+   7
+  ],
+  [
+   0,
+   8
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   9
+  ],
+  [
+   1,
+   10
+  ],
+  [
+   1,
+   11
+  ],
+  [
+   1,
+   12
+  ],
+  [
+   1,
+   13
+  ],
+  [
+   1,
+   14
+  ],
+  [
+   1,
+   15
+  ],
+  [
+   1,
+   16
+  ],
+  [
+   2,
+   9
+  ],
+  [
+   2,
+   10
+  ],
+  [
+   2,
+   11
+  ],
+  [
+   2,
+   12
+  ],
+  [
+   2,
+   13
+  ],
+  [
+   2,
+   14
+  ],
+  [
+   2,
+   15
+  ],
+  [
+   2,
+   16
+  ],
+  [
+   3,
+   9
+  ],
+  [
+   3,
+   10
+  ],
+  [
+   5,
+   9
+  ],
+  [
+   5,
+   10
+  ],
+  [
+   6,
+   9
+  ],
+  [
+   6,
+   17
+  ],
+  [
+   8,
+   9
+  ],
+  [
+   8,
+   10
+  ],
+  [
+   8,
+   17
+  ]
+ ]
+}

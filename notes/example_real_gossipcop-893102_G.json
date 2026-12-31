@@ -1,0 +1,1536 @@
+{
+ "article_id": "real_gossipcop-893102",
+ "label": "real",
+ "nodes": [
+  {
+   "id": 0,
+   "qid": "INTERACTION",
+   "name": "INTERACTION",
+   "type": "interaction"
+  },
+  {
+   "id": 1,
+   "qid": "Q26876",
+   "name": "Taylor Swift",
+   "type": "entity"
+  },
+  {
+   "id": 2,
+   "qid": "Q165911",
+   "name": "Usher (singer)",
+   "type": "entity"
+  },
+  {
+   "id": 3,
+   "qid": "Q19839914",
+   "name": "Billy Lynn's Long Halftime Walk (film)",
+   "type": "entity"
+  },
+  {
+   "id": 4,
+   "qid": "Q193977",
+   "name": "Music video",
+   "type": "entity"
+  },
+  {
+   "id": 5,
+   "qid": "Q1860",
+   "name": "English language",
+   "type": "neighbour"
+  },
+  {
+   "id": 6,
+   "qid": "Q30",
+   "name": "United States",
+   "type": "neighbour"
+  },
+  {
+   "id": 7,
+   "qid": "Q37073",
+   "name": "Pop music",
+   "type": "neighbour"
+  },
+  {
+   "id": 8,
+   "qid": "Q5",
+   "name": "Human",
+   "type": "neighbour"
+  },
+  {
+   "id": 9,
+   "qid": "Q33999",
+   "name": "Actor",
+   "type": "neighbour"
+  },
+  {
+   "id": 10,
+   "qid": "Q36834",
+   "name": "Composer",
+   "type": "neighbour"
+  },
+  {
+   "id": 11,
+   "qid": "Q177220",
+   "name": "singer",
+   "type": "neighbour"
+  },
+  {
+   "id": 12,
+   "qid": "Q488205",
+   "name": "Singer-songwriter",
+   "type": "neighbour"
+  },
+  {
+   "id": 13,
+   "qid": "Q639669",
+   "name": "Musician",
+   "type": "neighbour"
+  },
+  {
+   "id": 14,
+   "qid": "Q27440303",
+   "name": "Joe Alwyn",
+   "type": "neighbour"
+  },
+  {
+   "id": 15,
+   "qid": "Q23197",
+   "name": "Nashville, Tennessee",
+   "type": "neighbour"
+  },
+  {
+   "id": 16,
+   "qid": "Q83440",
+   "name": "Country music",
+   "type": "neighbour"
+  },
+  {
+   "id": 17,
+   "qid": "Q904528",
+   "name": "Grammy Award for Album of the Year",
+   "type": "neighbour"
+  },
+  {
+   "id": 18,
+   "qid": "Q2742487",
+   "name": "list of awards and nominations received by Taylor Swift",
+   "type": "neighbour"
+  },
+  {
+   "id": 19,
+   "qid": "Q7836292",
+   "name": "Travis Kelce",
+   "type": "neighbour"
+  },
+  {
+   "id": 20,
+   "qid": "Q5043",
+   "name": "Christianity",
+   "type": "neighbour"
+  },
+  {
+   "id": 21,
+   "qid": "Q5994",
+   "name": "Piano",
+   "type": "neighbour"
+  },
+  {
+   "id": 22,
+   "qid": "Q6607",
+   "name": "Guitar",
+   "type": "neighbour"
+  },
+  {
+   "id": 23,
+   "qid": "Q23359",
+   "name": "Taylor Lautner",
+   "type": "neighbour"
+  },
+  {
+   "id": 24,
+   "qid": "Q61285",
+   "name": "Ukulele",
+   "type": "neighbour"
+  },
+  {
+   "id": 25,
+   "qid": "Q81637",
+   "name": "Calvin Harris",
+   "type": "neighbour"
+  },
+  {
+   "id": 26,
+   "qid": "Q133313",
+   "name": "Jake Gyllenhaal",
+   "type": "neighbour"
+  },
+  {
+   "id": 27,
+   "qid": "Q186506",
+   "name": "mezzo-soprano",
+   "type": "neighbour"
+  },
+  {
+   "id": 28,
+   "qid": "Q215215",
+   "name": "John Mayer",
+   "type": "neighbour"
+  },
+  {
+   "id": 29,
+   "qid": "Q258896",
+   "name": "Banjo",
+   "type": "neighbour"
+  },
+  {
+   "id": 30,
+   "qid": "Q276736",
+   "name": "Taylor Swift discography",
+   "type": "neighbour"
+  },
+  {
+   "id": 31,
+   "qid": "Q295803",
+   "name": "Tom Hiddleston",
+   "type": "neighbour"
+  },
+  {
+   "id": 32,
+   "qid": "Q310300",
+   "name": "James Taylor",
+   "type": "neighbour"
+  },
+  {
+   "id": 33,
+   "qid": "Q372123",
+   "name": "MTV Video Music Award for Best Visual Effects",
+   "type": "neighbour"
+  },
+  {
+   "id": 34,
+   "qid": "Q373342",
+   "name": "Popular music",
+   "type": "neighbour"
+  },
+  {
+   "id": 35,
+   "qid": "Q428808",
+   "name": "Grammy Award for Best Song Written for Visual Media",
+   "type": "neighbour"
+  },
+  {
+   "id": 36,
+   "qid": "Q528626",
+   "name": "West Reading",
+   "type": "neighbour"
+  },
+  {
+   "id": 37,
+   "qid": "Q617869",
+   "name": "MTV Video Music Award for Best Pop Video",
+   "type": "neighbour"
+  },
+  {
+   "id": 38,
+   "qid": "Q822146",
+   "name": "Lyricist",
+   "type": "neighbour"
+  },
+  {
+   "id": 39,
+   "qid": "Q891885",
+   "name": "Broadcast Music, Inc.",
+   "type": "neighbour"
+  },
+  {
+   "id": 40,
+   "qid": "Q1027891",
+   "name": "Grammy Award for Best Pop Vocal Album",
+   "type": "neighbour"
+  },
+  {
+   "id": 41,
+   "qid": "Q1065651",
+   "name": "MTV Video Music Award for Video of the Year",
+   "type": "neighbour"
+  },
+  {
+   "id": 42,
+   "qid": "Q1091031",
+   "name": "MTV Video Music Award for Best Female Video",
+   "type": "neighbour"
+  },
+  {
+   "id": 43,
+   "qid": "Q1161114",
+   "name": "MTV Video Music Award for Best Collaboration",
+   "type": "neighbour"
+  },
+  {
+   "id": 44,
+   "qid": "Q1441539",
+   "name": "American Music Award for Favorite Country Album",
+   "type": "neighbour"
+  },
+  {
+   "id": 45,
+   "qid": "Q1441582",
+   "name": "American Music Award for Favorite Country Female Artist",
+   "type": "neighbour"
+  },
+  {
+   "id": 46,
+   "qid": "Q1441929",
+   "name": "American Music Award for Favorite Pop/Rock Female Artist",
+   "type": "neighbour"
+  },
+  {
+   "id": 47,
+   "qid": "Q1453643",
+   "name": "Grammy Award for Best New Artist",
+   "type": "neighbour"
+  },
+  {
+   "id": 48,
+   "qid": "Q2902300",
+   "name": "Big Machine Records",
+   "type": "neighbour"
+  },
+  {
+   "id": 49,
+   "qid": "Q2976730",
+   "name": "Grammy Award for Best Music Video",
+   "type": "neighbour"
+  },
+  {
+   "id": 50,
+   "qid": "Q3626966",
+   "name": "Harry Styles",
+   "type": "neighbour"
+  },
+  {
+   "id": 51,
+   "qid": "Q3981665",
+   "name": "Taylor",
+   "type": "neighbour"
+  },
+  {
+   "id": 52,
+   "qid": "Q4413456",
+   "name": "Republic Records",
+   "type": "neighbour"
+  },
+  {
+   "id": 53,
+   "qid": "Q4913761",
+   "name": "WikiProject Biography",
+   "type": "neighbour"
+  },
+  {
+   "id": 54,
+   "qid": "Q4994728",
+   "name": "Grammy Award for Best Country Album",
+   "type": "neighbour"
+  },
+  {
+   "id": 55,
+   "qid": "Q16557",
+   "name": "Dallas",
+   "type": "neighbour"
+  },
+  {
+   "id": 56,
+   "qid": "Q2831",
+   "name": "Michael Jackson",
+   "type": "neighbour"
+  },
+  {
+   "id": 57,
+   "qid": "Q11401",
+   "name": "Hip hop music",
+   "type": "neighbour"
+  },
+  {
+   "id": 58,
+   "qid": "Q27914",
+   "name": "Tenor",
+   "type": "neighbour"
+  },
+  {
+   "id": 59,
+   "qid": "Q131272",
+   "name": "Soul music",
+   "type": "neighbour"
+  },
+  {
+   "id": 60,
+   "qid": "Q183945",
+   "name": "Record producer",
+   "type": "neighbour"
+  },
+  {
+   "id": 61,
+   "qid": "Q211756",
+   "name": "Dance-pop",
+   "type": "neighbour"
+  },
+  {
+   "id": 62,
+   "qid": "Q316930",
+   "name": "Dance music",
+   "type": "neighbour"
+  },
+  {
+   "id": 63,
+   "qid": "Q438366",
+   "name": "Rozonda Thomas",
+   "type": "neighbour"
+  },
+  {
+   "id": 64,
+   "qid": "Q451842",
+   "name": "Amadeus Austrian Music Awards",
+   "type": "neighbour"
+  },
+  {
+   "id": 65,
+   "qid": "Q570543",
+   "name": "Usher discography",
+   "type": "neighbour"
+  },
+  {
+   "id": 66,
+   "qid": "Q664167",
+   "name": "Arista Records",
+   "type": "neighbour"
+  },
+  {
+   "id": 67,
+   "qid": "Q753110",
+   "name": "Songwriter",
+   "type": "neighbour"
+  },
+  {
+   "id": 68,
+   "qid": "Q850412",
+   "name": "Contemporary R&amp;B",
+   "type": "neighbour"
+  },
+  {
+   "id": 69,
+   "qid": "Q936573",
+   "name": "crunk",
+   "type": "neighbour"
+  },
+  {
+   "id": 70,
+   "qid": "Q1338446",
+   "name": "LaFace Records",
+   "type": "neighbour"
+  },
+  {
+   "id": 71,
+   "qid": "Q1542136",
+   "name": "Grammy Award for Best Contemporary R&B Album",
+   "type": "neighbour"
+  },
+  {
+   "id": 72,
+   "qid": "Q1542172",
+   "name": "Grammy Award for Best Melodic Rap Performance",
+   "type": "neighbour"
+  },
+  {
+   "id": 73,
+   "qid": "Q2134042",
+   "name": "Raymond",
+   "type": "neighbour"
+  },
+  {
+   "id": 74,
+   "qid": "Q3334526",
+   "name": "NRJ Music Award for International Male Artist of the Year",
+   "type": "neighbour"
+  },
+  {
+   "id": 75,
+   "qid": "Q3788039",
+   "name": "Tameka Foster",
+   "type": "neighbour"
+  },
+  {
+   "id": 76,
+   "qid": "Q5716684",
+   "name": "dancer",
+   "type": "neighbour"
+  },
+  {
+   "id": 77,
+   "qid": "Q6581097",
+   "name": "male",
+   "type": "neighbour"
+  },
+  {
+   "id": 78,
+   "qid": "Q7056810",
+   "name": "North Springs High School",
+   "type": "neighbour"
+  },
+  {
+   "id": 79,
+   "qid": "Q8245630",
+   "name": "Category:Usher (musician)",
+   "type": "neighbour"
+  },
+  {
+   "id": 80,
+   "qid": "Q10798782",
+   "name": "television actor",
+   "type": "neighbour"
+  },
+  {
+   "id": 81,
+   "qid": "Q10800557",
+   "name": "film actor",
+   "type": "neighbour"
+  },
+  {
+   "id": 82,
+   "qid": "Q11043705",
+   "name": "Template:Usher",
+   "type": "neighbour"
+  },
+  {
+   "id": 83,
+   "qid": "Q14387543",
+   "name": "Template:Usher songs",
+   "type": "neighbour"
+  },
+  {
+   "id": 84,
+   "qid": "Q17172850",
+   "name": "voice",
+   "type": "neighbour"
+  },
+  {
+   "id": 85,
+   "qid": "Q17985761",
+   "name": "star on Hollywood Walk of Fame",
+   "type": "neighbour"
+  },
+  {
+   "id": 86,
+   "qid": "Q22237226",
+   "name": "Grace Miguel",
+   "type": "neighbour"
+  },
+  {
+   "id": 87,
+   "qid": "Q50074604",
+   "name": "RCA",
+   "type": "neighbour"
+  },
+  {
+   "id": 88,
+   "qid": "Q60723829",
+   "name": "pop singer",
+   "type": "neighbour"
+  },
+  {
+   "id": 89,
+   "qid": "Q106427475",
+   "name": "Usher",
+   "type": "neighbour"
+  },
+  {
+   "id": 90,
+   "qid": "Q112480358",
+   "name": "Jennifer Raymond",
+   "type": "neighbour"
+  },
+  {
+   "id": 91,
+   "qid": "Q140069338",
+   "name": "Naviyd",
+   "type": "neighbour"
+  },
+  {
+   "id": 92,
+   "qid": "Q160726",
+   "name": "Ang Lee",
+   "type": "neighbour"
+  },
+  {
+   "id": 93,
+   "qid": "Q145",
+   "name": "United Kingdom",
+   "type": "neighbour"
+  },
+  {
+   "id": 94,
+   "qid": "Q1428",
+   "name": "Georgia (U.S. state)",
+   "type": "neighbour"
+  },
+  {
+   "id": 95,
+   "qid": "Q11424",
+   "name": "Film",
+   "type": "neighbour"
+  },
+  {
+   "id": 96,
+   "qid": "Q16473",
+   "name": "Steve Martin",
+   "type": "neighbour"
+  },
+  {
+   "id": 97,
+   "qid": "Q126599",
+   "name": "Kristen Stewart",
+   "type": "neighbour"
+  },
+  {
+   "id": 98,
+   "qid": "Q130232",
+   "name": "Drama (genre)",
+   "type": "neighbour"
+  },
+  {
+   "id": 99,
+   "qid": "Q178166",
+   "name": "Vin Diesel",
+   "type": "neighbour"
+  },
+  {
+   "id": 100,
+   "qid": "Q219717",
+   "name": "Chris Tucker",
+   "type": "neighbour"
+  },
+  {
+   "id": 101,
+   "qid": "Q229390",
+   "name": "3D film",
+   "type": "neighbour"
+  },
+  {
+   "id": 102,
+   "qid": "Q298371",
+   "name": "Garrett Hedlund",
+   "type": "neighbour"
+  },
+  {
+   "id": 103,
+   "qid": "Q369747",
+   "name": "War film",
+   "type": "neighbour"
+  },
+  {
+   "id": 104,
+   "qid": "Q512105",
+   "name": "Deirdre Lovejoy",
+   "type": "neighbour"
+  },
+  {
+   "id": 105,
+   "qid": "Q514311",
+   "name": "Tim Squyres",
+   "type": "neighbour"
+  },
+  {
+   "id": 106,
+   "qid": "Q515095",
+   "name": "Tim Blake Nelson",
+   "type": "neighbour"
+  },
+  {
+   "id": 107,
+   "qid": "Q585668",
+   "name": "John Toll",
+   "type": "neighbour"
+  },
+  {
+   "id": 108,
+   "qid": "Q651454",
+   "name": "TriStar Pictures",
+   "type": "neighbour"
+  },
+  {
+   "id": 109,
+   "qid": "Q723685",
+   "name": "Video on demand",
+   "type": "neighbour"
+  },
+  {
+   "id": 110,
+   "qid": "Q907311",
+   "name": "Netflix",
+   "type": "neighbour"
+  },
+  {
+   "id": 111,
+   "qid": "Q931009",
+   "name": "Simon Beaufoy",
+   "type": "neighbour"
+  },
+  {
+   "id": 112,
+   "qid": "Q1377143",
+   "name": "Jeff Danna",
+   "type": "neighbour"
+  },
+  {
+   "id": 113,
+   "qid": "Q1907247",
+   "name": "Mason Lee",
+   "type": "neighbour"
+  },
+  {
+   "id": 114,
+   "qid": "Q2463688",
+   "name": "Brian Bell",
+   "type": "neighbour"
+  },
+  {
+   "id": 115,
+   "qid": "Q4885665",
+   "name": "Ben Fountain",
+   "type": "neighbour"
+  },
+  {
+   "id": 116,
+   "qid": "Q6755521",
+   "name": "Marc E. Platt",
+   "type": "neighbour"
+  },
+  {
+   "id": 117,
+   "qid": "Q16236455",
+   "name": "Ben Platt (actor)",
+   "type": "neighbour"
+  },
+  {
+   "id": 118,
+   "qid": "Q17402889",
+   "name": "Ric Reitz",
+   "type": "neighbour"
+  },
+  {
+   "id": 119,
+   "qid": "Q18162361",
+   "name": "Stro",
+   "type": "neighbour"
+  },
+  {
+   "id": 120,
+   "qid": "Q18207470",
+   "name": "Billy Lynn's Long Halftime Walk",
+   "type": "neighbour"
+  },
+  {
+   "id": 121,
+   "qid": "Q18665344",
+   "name": "R",
+   "type": "neighbour"
+  },
+  {
+   "id": 122,
+   "qid": "Q20644796",
+   "name": "FSK 12",
+   "type": "neighbour"
+  },
+  {
+   "id": 123,
+   "qid": "Q20740615",
+   "name": "Beau Knapp",
+   "type": "neighbour"
+  },
+  {
+   "id": 124,
+   "qid": "Q21571489",
+   "name": "Category IV",
+   "type": "neighbour"
+  },
+  {
+   "id": 125,
+   "qid": "Q22006653",
+   "name": "color",
+   "type": "neighbour"
+  },
+  {
+   "id": 126,
+   "qid": "Q23649984",
+   "name": "16",
+   "type": "neighbour"
+  },
+  {
+   "id": 127,
+   "qid": "Q23817729",
+   "name": "no age restriction",
+   "type": "neighbour"
+  },
+  {
+   "id": 128,
+   "qid": "Q27253945",
+   "name": "not recommended for children under 12",
+   "type": "neighbour"
+  },
+  {
+   "id": 129,
+   "qid": "Q27915576",
+   "name": "N - 15",
+   "type": "neighbour"
+  },
+  {
+   "id": 130,
+   "qid": "Q52207399",
+   "name": "film based on a novel",
+   "type": "neighbour"
+  },
+  {
+   "id": 131,
+   "qid": "Q24862",
+   "name": "Short film",
+   "type": "neighbour"
+  },
+  {
+   "id": 132,
+   "qid": "Q1478173",
+   "name": "One shot (music video)",
+   "type": "neighbour"
+  },
+  {
+   "id": 133,
+   "qid": "Q2188189",
+   "name": "musical work",
+   "type": "neighbour"
+  },
+  {
+   "id": 134,
+   "qid": "Q2431196",
+   "name": "audiovisual work",
+   "type": "neighbour"
+  },
+  {
+   "id": 135,
+   "qid": "Q2663496",
+   "name": "list of most expensive music videos",
+   "type": "neighbour"
+  },
+  {
+   "id": 136,
+   "qid": "Q5454224",
+   "name": "list of music videos aired by MTV on its first day of broadcast",
+   "type": "neighbour"
+  },
+  {
+   "id": 137,
+   "qid": "Q6173448",
+   "name": "Wikipedia:Vital articles/Level/4",
+   "type": "neighbour"
+  },
+  {
+   "id": 138,
+   "qid": "Q6629088",
+   "name": "list of most viewed YouTube videos",
+   "type": "neighbour"
+  },
+  {
+   "id": 139,
+   "qid": "Q6630015",
+   "name": "list of music videos set in London",
+   "type": "neighbour"
+  },
+  {
+   "id": 140,
+   "qid": "Q7144833",
+   "name": "Category:Music videos",
+   "type": "neighbour"
+  },
+  {
+   "id": 141,
+   "qid": "Q7879143",
+   "name": "Template:External music video",
+   "type": "neighbour"
+  },
+  {
+   "id": 142,
+   "qid": "Q22876097",
+   "name": "Template:Infobox music video",
+   "type": "neighbour"
+  },
+  {
+   "id": 143,
+   "qid": "Q27661391",
+   "name": "list of models in music videos",
+   "type": "neighbour"
+  },
+  {
+   "id": 144,
+   "qid": "Q27663328",
+   "name": "list of viral music videos",
+   "type": "neighbour"
+  },
+  {
+   "id": 145,
+   "qid": "Q55648133",
+   "name": "list of K-pop music videos banned by South Korean television networks",
+   "type": "neighbour"
+  },
+  {
+   "id": 146,
+   "qid": "Q110900120",
+   "name": "type of cinematic work",
+   "type": "neighbour"
+  },
+  {
+   "id": 147,
+   "qid": "Q131315584",
+   "name": "Complicated",
+   "type": "neighbour"
+  }
+ ],
+ "edges": [
+  [
+   0,
+   1
+  ],
+  [
+   0,
+   2
+  ],
+  [
+   0,
+   3
+  ],
+  [
+   0,
+   4
+  ],
+  [
+   1,
+   5
+  ],
+  [
+   1,
+   6
+  ],
+  [
+   1,
+   7
+  ],
+  [
+   1,
+   8
+  ],
+  [
+   1,
+   9
+  ],
+  [
+   1,
+   10
+  ],
+  [
+   1,
+   11
+  ],
+  [
+   1,
+   12
+  ],
+  [
+   1,
+   13
+  ],
+  [
+   1,
+   14
+  ],
+  [
+   1,
+   15
+  ],
+  [
+   1,
+   16
+  ],
+  [
+   1,
+   17
+  ],
+  [
+   1,
+   18
+  ],
+  [
+   1,
+   19
+  ],
+  [
+   1,
+   20
+  ],
+  [
+   1,
+   21
+  ],
+  [
+   1,
+   22
+  ],
+  [
+   1,
+   23
+  ],
+  [
+   1,
+   24
+  ],
+  [
+   1,
+   25
+  ],
+  [
+   1,
+   26
+  ],
+  [
+   1,
+   27
+  ],
+  [
+   1,
+   28
+  ],
+  [
+   1,
+   29
+  ],
+  [
+   1,
+   30
+  ],
+  [
+   1,
+   31
+  ],
+  [
+   1,
+   32
+  ],
+  [
+   1,
+   33
+  ],
+  [
+   1,
+   34
+  ],
+  [
+   1,
+   35
+  ],
+  [
+   1,
+   36
+  ],
+  [
+   1,
+   37
+  ],
+  [
+   1,
+   38
+  ],
+  [
+   1,
+   39
+  ],
+  [
+   1,
+   40
+  ],
+  [
+   1,
+   41
+  ],
+  [
+   1,
+   42
+  ],
+  [
+   1,
+   43
+  ],
+  [
+   1,
+   44
+  ],
+  [
+   1,
+   45
+  ],
+  [
+   1,
+   46
+  ],
+  [
+   1,
+   47
+  ],
+  [
+   1,
+   48
+  ],
+  [
+   1,
+   49
+  ],
+  [
+   1,
+   50
+  ],
+  [
+   1,
+   51
+  ],
+  [
+   1,
+   52
+  ],
+  [
+   1,
+   53
+  ],
+  [
+   1,
+   54
+  ],
+  [
+   2,
+   5
+  ],
+  [
+   2,
+   6
+  ],
+  [
+   2,
+   7
+  ],
+  [
+   2,
+   8
+  ],
+  [
+   2,
+   9
+  ],
+  [
+   2,
+   10
+  ],
+  [
+   2,
+   11
+  ],
+  [
+   2,
+   12
+  ],
+  [
+   2,
+   13
+  ],
+  [
+   2,
+   55
+  ],
+  [
+   2,
+   56
+  ],
+  [
+   2,
+   57
+  ],
+  [
+   2,
+   58
+  ],
+  [
+   2,
+   59
+  ],
+  [
+   2,
+   60
+  ],
+  [
+   2,
+   61
+  ],
+  [
+   2,
+   62
+  ],
+  [
+   2,
+   63
+  ],
+  [
+   2,
+   64
+  ],
+  [
+   2,
+   65
+  ],
+  [
+   2,
+   66
+  ],
+  [
+   2,
+   67
+  ],
+  [
+   2,
+   68
+  ],
+  [
+   2,
+   69
+  ],
+  [
+   2,
+   70
+  ],
+  [
+   2,
+   71
+  ],
+  [
+   2,
+   72
+  ],
+  [
+   2,
+   73
+  ],
+  [
+   2,
+   74
+  ],
+  [
+   2,
+   75
+  ],
+  [
+   2,
+   76
+  ],
+  [
+   2,
+   77
+  ],
+  [
+   2,
+   78
+  ],
+  [
+   2,
+   79
+  ],
+  [
+   2,
+   80
+  ],
+  [
+   2,
+   81
+  ],
+  [
+   2,
+   82
+  ],
+  [
+   2,
+   83
+  ],
+  [
+   2,
+   84
+  ],
+  [
+   2,
+   85
+  ],
+  [
+   2,
+   86
+  ],
+  [
+   2,
+   87
+  ],
+  [
+   2,
+   88
+  ],
+  [
+   2,
+   89
+  ],
+  [
+   2,
+   90
+  ],
+  [
+   2,
+   91
+  ],
+  [
+   3,
+   5
+  ],
+  [
+   3,
+   6
+  ],
+  [
+   3,
+   14
+  ],
+  [
+   3,
+   55
+  ],
+  [
+   3,
+   92
+  ],
+  [
+   3,
+   93
+  ],
+  [
+   3,
+   94
+  ],
+  [
+   3,
+   95
+  ],
+  [
+   3,
+   96
+  ],
+  [
+   3,
+   97
+  ],
+  [
+   3,
+   98
+  ],
+  [
+   3,
+   99
+  ],
+  [
+   3,
+   100
+  ],
+  [
+   3,
+   101
+  ],
+  [
+   3,
+   102
+  ],
+  [
+   3,
+   103
+  ],
+  [
+   3,
+   104
+  ],
+  [
+   3,
+   105
+  ],
+  [
+   3,
+   106
+  ],
+  [
+   3,
+   107
+  ],
+  [
+   3,
+   108
+  ],
+  [
+   3,
+   109
+  ],
+  [
+   3,
+   110
+  ],
+  [
+   3,
+   111
+  ],
+  [
+   3,
+   112
+  ],
+  [
+   3,
+   113
+  ],
+  [
+   3,
+   114
+  ],
+  [
+   3,
+   115
+  ],
+  [
+   3,
+   116
+  ],
+  [
+   3,
+   117
+  ],
+  [
+   3,
+   118
+  ],
+  [
+   3,
+   119
+  ],
+  [
+   3,
+   120
+  ],
+  [
+   3,
+   121
+  ],
+  [
+   3,
+   122
+  ],
+  [
+   3,
+   123
+  ],
+  [
+   3,
+   124
+  ],
+  [
+   3,
+   125
+  ],
+  [
+   3,
+   126
+  ],
+  [
+   3,
+   127
+  ],
+  [
+   3,
+   128
+  ],
+  [
+   3,
+   129
+  ],
+  [
+   3,
+   130
+  ],
+  [
+   4,
+   131
+  ],
+  [
+   4,
+   132
+  ],
+  [
+   4,
+   133
+  ],
+  [
+   4,
+   134
+  ],
+  [
+   4,
+   135
+  ],
+  [
+   4,
+   136
+  ],
+  [
+   4,
+   137
+  ],
+  [
+   4,
+   138
+  ],
+  [
+   4,
+   139
+  ],
+  [
+   4,
+   140
+  ],
+  [
+   4,
+   141
+  ],
+  [
+   4,
+   142
+  ],
+  [
+   4,
+   143
+  ],
+  [
+   4,
+   144
+  ],
+  [
+   4,
+   145
+  ],
+  [
+   4,
+   146
+  ],
+  [
+   4,
+   147
+  ]
+ ]
+}

@@ -1,0 +1,224 @@
+{
+ "article_id": "fake_politifact13589",
+ "label": "fake",
+ "nodes": [
+  {
+   "id": 0,
+   "qid": "INTERACTION",
+   "name": "INTERACTION",
+   "type": "interaction"
+  },
+  {
+   "id": 1,
+   "qid": "Q2393592",
+   "name": "Indosat Ooredoo",
+   "type": "entity"
+  },
+  {
+   "id": 2,
+   "qid": "Q12542",
+   "name": "Aztec",
+   "type": "entity"
+  },
+  {
+   "id": 3,
+   "qid": "Q1493154",
+   "name": "Akan religion",
+   "type": "entity"
+  },
+  {
+   "id": 4,
+   "qid": "Q1125473",
+   "name": "Positif (magazine)",
+   "type": "entity"
+  },
+  {
+   "id": 5,
+   "qid": "Q579485",
+   "name": "Pearl Drums",
+   "type": "entity"
+  },
+  {
+   "id": 6,
+   "qid": "Q3499308",
+   "name": "Debit card cashback",
+   "type": "entity"
+  },
+  {
+   "id": 7,
+   "qid": "Q178440",
+   "name": "Dari language",
+   "type": "entity"
+  },
+  {
+   "id": 8,
+   "qid": "Q524158",
+   "name": "Kami",
+   "type": "entity"
+  },
+  {
+   "id": 9,
+   "qid": "Q80344",
+   "name": "Mount Olympus",
+   "type": "entity"
+  },
+  {
+   "id": 10,
+   "qid": "Q177998",
+   "name": "Agar",
+   "type": "entity"
+  },
+  {
+   "id": 11,
+   "qid": "Q4830453",
+   "name": "Business",
+   "type": "neighbour"
+  },
+  {
+   "id": 12,
+   "qid": "Q19219752",
+   "name": "Meyers Konversations-Lexikon, 4th edition (1885–1890)",
+   "type": "neighbour"
+  },
+  {
+   "id": 13,
+   "qid": "Q19180675",
+   "name": "Small Brockhaus and Efron Encyclopedic Dictionary",
+   "type": "neighbour"
+  },
+  {
+   "id": 14,
+   "qid": "Q3181656",
+   "name": "The Nuttall Encyclopædia",
+   "type": "neighbour"
+  },
+  {
+   "id": 15,
+   "qid": "Q6173448",
+   "name": "Wikipedia:Vital articles/Level/4",
+   "type": "neighbour"
+  },
+  {
+   "id": 16,
+   "qid": "Q13028710",
+   "name": "Belarusian encyclopedia",
+   "type": "neighbour"
+  },
+  {
+   "id": 17,
+   "qid": "Q16082057",
+   "name": "The New Student's Reference Work",
+   "type": "neighbour"
+  }
+ ],
+ "edges": [
+  [
+   0,
+   1
+  ],
+  [
+   0,
+   2
+  ],
+  [
+   0,
+   3
+  ],
+  [
+   0,
+   4
+  ],
+  [
+   0,
+   5
+  ],
+  [
+   0,
+   6
+  ],
+  [
+   0,
+   7
+  ],
+  [
+   0,
+   8
+  ],
+  [
+   0,
+   9
+  ],
+  [
+   0,
+   10
+  ],
+  [
+   1,
+   11
+  ],
+  [
+   2,
+   12
+  ],
+  [
+   2,
+   13
+  ],
+  [
+   2,
+   14
+  ],
+  [
+   2,
+   15
+  ],
+  [
+   2,
+   16
+  ],
+  [
+   2,
+   17
+  ],
+  [
+   5,
+   11
+  ],
+  [
+   8,
+   12
+  ],
+  [
+   9,
+   12
+  ],
+  [
+   9,
+   13
+  ],
+  [
+   9,
+   14
+  ],
+  [
+   9,
+   15
+  ],
+  [
+   9,
+   17
+  ],
+  [
+   10,
+   12
+  ],
+  [
+   10,
+   13
+  ],
+  [
+   10,
+   16
+  ]
+ ]
+}

@@ -1,0 +1,9 @@
+,F1 fake (mean of 5 folds),std
+always fake,0.341,0.0
+random (class prior),0.194,0.0
+number of entities,0.0,0.0
+"size of G (nodes, edges)",0.0,0.0
+"size of G' (nodes, edges)",0.0,0.0
+number of entities (balanced),0.337,0.009
+"size of G (nodes, edges) (balanced)",0.337,0.006
+"size of G' (nodes, edges) (balanced)",0.302,0.004

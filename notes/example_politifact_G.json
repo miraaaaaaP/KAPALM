@@ -1,0 +1,592 @@
+{
+ "article_id": "fake_politifact14273",
+ "label": "fake",
+ "nodes": [
+  {
+   "id": 0,
+   "qid": "INTERACTION",
+   "name": "INTERACTION",
+   "type": "interaction"
+  },
+  {
+   "id": 1,
+   "qid": "Q2734496",
+   "name": "Hidden &amp; Dangerous",
+   "type": "entity"
+  },
+  {
+   "id": 2,
+   "qid": "Q55076544",
+   "name": "Cyanide",
+   "type": "entity"
+  },
+  {
+   "id": 3,
+   "qid": "Q170430",
+   "name": "Predation",
+   "type": "entity"
+  },
+  {
+   "id": 4,
+   "qid": "Q1364862",
+   "name": "The Big Issue",
+   "type": "entity"
+  },
+  {
+   "id": 5,
+   "qid": "Q1860",
+   "name": "English language",
+   "type": "neighbour"
+  },
+  {
+   "id": 6,
+   "qid": "Q20",
+   "name": "Norway",
+   "type": "neighbour"
+  },
+  {
+   "id": 7,
+   "qid": "Q21",
+   "name": "England",
+   "type": "neighbour"
+  },
+  {
+   "id": 8,
+   "qid": "Q213",
+   "name": "Czech Republic",
+   "type": "neighbour"
+  },
+  {
+   "id": 9,
+   "qid": "Q250",
+   "name": "Computer keyboard",
+   "type": "neighbour"
+  },
+  {
+   "id": 10,
+   "qid": "Q362",
+   "name": "World War II",
+   "type": "neighbour"
+  },
+  {
+   "id": 11,
+   "qid": "Q1406",
+   "name": "Microsoft Windows",
+   "type": "neighbour"
+  },
+  {
+   "id": 12,
+   "qid": "Q7889",
+   "name": "Video game",
+   "type": "neighbour"
+  },
+  {
+   "id": 13,
+   "qid": "Q7982",
+   "name": "CD-ROM",
+   "type": "neighbour"
+  },
+  {
+   "id": 14,
+   "qid": "Q10677",
+   "name": "PlayStation",
+   "type": "neighbour"
+  },
+  {
+   "id": 15,
+   "qid": "Q94933",
+   "name": "Take-Two Interactive",
+   "type": "neighbour"
+  },
+  {
+   "id": 16,
+   "qid": "Q184198",
+   "name": "Dreamcast",
+   "type": "neighbour"
+  },
+  {
+   "id": 17,
+   "qid": "Q208850",
+   "name": "single-player video game",
+   "type": "neighbour"
+  },
+  {
+   "id": 18,
+   "qid": "Q222045",
+   "name": "2K Czech",
+   "type": "neighbour"
+  },
+  {
+   "id": 19,
+   "qid": "Q269415",
+   "name": "digital distribution",
+   "type": "neighbour"
+  },
+  {
+   "id": 20,
+   "qid": "Q270948",
+   "name": "action game",
+   "type": "neighbour"
+  },
+  {
+   "id": 21,
+   "qid": "Q337535",
+   "name": "Steam",
+   "type": "neighbour"
+  },
+  {
+   "id": 22,
+   "qid": "Q1486288",
+   "name": "GOG.com",
+   "type": "neighbour"
+  },
+  {
+   "id": 23,
+   "qid": "Q1758804",
+   "name": "co-op mode",
+   "type": "neighbour"
+  },
+  {
+   "id": 24,
+   "qid": "Q6895044",
+   "name": "multiplayer video game",
+   "type": "neighbour"
+  },
+  {
+   "id": 25,
+   "qid": "Q9414367",
+   "name": "Category:Hidden & Dangerous",
+   "type": "neighbour"
+  },
+  {
+   "id": 26,
+   "qid": "Q14864331",
+   "name": "Mature 17+",
+   "type": "neighbour"
+  },
+  {
+   "id": 27,
+   "qid": "Q14920393",
+   "name": "USK 16",
+   "type": "neighbour"
+  },
+  {
+   "id": 28,
+   "qid": "Q108370976",
+   "name": "Hidden & Dangerous",
+   "type": "neighbour"
+  },
+  {
+   "id": 29,
+   "qid": "Q867541",
+   "name": "Encyclopædia Britannica 11th edition",
+   "type": "neighbour"
+  },
+  {
+   "id": 30,
+   "qid": "Q185076",
+   "name": "cyanide anion",
+   "type": "neighbour"
+  },
+  {
+   "id": 31,
+   "qid": "Q12370",
+   "name": "salt",
+   "type": "neighbour"
+  },
+  {
+   "id": 32,
+   "qid": "Q107968",
+   "name": "anion",
+   "type": "neighbour"
+  },
+  {
+   "id": 33,
+   "qid": "Q333936",
+   "name": "nitrile",
+   "type": "neighbour"
+  },
+  {
+   "id": 34,
+   "qid": "Q2901852",
+   "name": "carbon compound",
+   "type": "neighbour"
+  },
+  {
+   "id": 35,
+   "qid": "Q3416481",
+   "name": "cyanyl",
+   "type": "neighbour"
+  },
+  {
+   "id": 36,
+   "qid": "Q3685323",
+   "name": "nitrogen compound",
+   "type": "neighbour"
+  },
+  {
+   "id": 37,
+   "qid": "Q7215636",
+   "name": "Category:Cyanides",
+   "type": "neighbour"
+  },
+  {
+   "id": 38,
+   "qid": "Q9281462",
+   "name": "cyano group",
+   "type": "neighbour"
+  },
+  {
+   "id": 39,
+   "qid": "Q25399444",
+   "name": "Template:Cyanides",
+   "type": "neighbour"
+  },
+  {
+   "id": 40,
+   "qid": "Q47154513",
+   "name": "structural class of chemical entities",
+   "type": "neighbour"
+  },
+  {
+   "id": 41,
+   "qid": "Q67443111",
+   "name": "bitter almond fragrance",
+   "type": "neighbour"
+  },
+  {
+   "id": 42,
+   "qid": "Q29017578",
+   "name": "predator",
+   "type": "neighbour"
+  },
+  {
+   "id": 43,
+   "qid": "Q36963",
+   "name": "hunting",
+   "type": "neighbour"
+  },
+  {
+   "id": 44,
+   "qid": "Q844482",
+   "name": "killing",
+   "type": "neighbour"
+  },
+  {
+   "id": 45,
+   "qid": "Q2178572",
+   "name": "predator–prey system",
+   "type": "neighbour"
+  },
+  {
+   "id": 46,
+   "qid": "Q3528593",
+   "name": "prey",
+   "type": "neighbour"
+  },
+  {
+   "id": 47,
+   "qid": "Q6173448",
+   "name": "Wikipedia:Vital articles/Level/4",
+   "type": "neighbour"
+  },
+  {
+   "id": 48,
+   "qid": "Q8789531",
+   "name": "Category:Predation",
+   "type": "neighbour"
+  },
+  {
+   "id": 49,
+   "qid": "Q14819856",
+   "name": "feeding behavior",
+   "type": "neighbour"
+  },
+  {
+   "id": 50,
+   "qid": "Q111171519",
+   "name": "cross-species interaction",
+   "type": "neighbour"
+  },
+  {
+   "id": 51,
+   "qid": "Q6221956",
+   "name": "John Bird",
+   "type": "neighbour"
+  },
+  {
+   "id": 52,
+   "qid": "Q145",
+   "name": "United Kingdom",
+   "type": "neighbour"
+  },
+  {
+   "id": 53,
+   "qid": "Q2006125",
+   "name": "street newspaper",
+   "type": "neighbour"
+  },
+  {
+   "id": 54,
+   "qid": "Q6052189",
+   "name": "International Network of Street Papers",
+   "type": "neighbour"
+  },
+  {
+   "id": 55,
+   "qid": "Q116948052",
+   "name": "The Big Rissue",
+   "type": "neighbour"
+  },
+  {
+   "id": 56,
+   "qid": "Q135045355",
+   "name": "Gordon Roddick",
+   "type": "neighbour"
+  },
+  {
+   "id": 57,
+   "qid": "Q135656545",
+   "name": "The Big Issue Korea",
+   "type": "neighbour"
+  }
+ ],
+ "edges": [
+  [
+   0,
+   1
+  ],
+  [
+   0,
+   2
+  ],
+  [
+   0,
+   3
+  ],
+  [
+   0,
+   4
+  ],
+  [
+   1,
+   5
+  ],
+  [
+   1,
+   6
+  ],
+  [
+   1,
+   7
+  ],
+  [
+   1,
+   8
+  ],
+  [
+   1,
+   9
+  ],
+  [
+   1,
+   10
+  ],
+  [
+   1,
+   11
+  ],
+  [
+   1,
+   12
+  ],
+  [
+   1,
+   13
+  ],
+  [
+   1,
+   14
+  ],
+  [
+   1,
+   15
+  ],
+  [
+   1,
+   16
+  ],
+  [
+   1,
+   17
+  ],
+  [
+   1,
+   18
+  ],
+  [
+   1,
+   19
+  ],
+  [
+   1,
+   20
+  ],
+  [
+   1,
+   21
+  ],
+  [
+   1,
+   22
+  ],
+  [
+   1,
+   23
+  ],
+  [
+   1,
+   24
+  ],
+  [
+   1,
+   25
+  ],
+  [
+   1,
+   26
+  ],
+  [
+   1,
+   27
+  ],
+  [
+   1,
+   28
+  ],
+  [
+   2,
+   29
+  ],
+  [
+   2,
+   30
+  ],
+  [
+   2,
+   31
+  ],
+  [
+   2,
+   32
+  ],
+  [
+   2,
+   33
+  ],
+  [
+   2,
+   34
+  ],
+  [
+   2,
+   35
+  ],
+  [
+   2,
+   36
+  ],
+  [
+   2,
+   37
+  ],
+  [
+   2,
+   38
+  ],
+  [
+   2,
+   39
+  ],
+  [
+   2,
+   40
+  ],
+  [
+   2,
+   41
+  ],
+  [
+   3,
+   29
+  ],
+  [
+   3,
+   42
+  ],
+  [
+   3,
+   43
+  ],
+  [
+   3,
+   44
+  ],
+  [
+   3,
+   45
+  ],
+  [
+   3,
+   46
+  ],
+  [
+   3,
+   47
+  ],
+  [
+   3,
+   48
+  ],
+  [
+   3,
+   49
+  ],
+  [
+   3,
+   50
+  ],
+  [
+   4,
+   5
+  ],
+  [
+   4,
+   51
+  ],
+  [
+   4,
+   52
+  ],
+  [
+   4,
+   53
+  ],
+  [
+   4,
+   54
+  ],
+  [
+   4,
+   55
+  ],
+  [
+   4,
+   56
+  ],
+  [
+   4,
+   57
+  ]
+ ]
+}

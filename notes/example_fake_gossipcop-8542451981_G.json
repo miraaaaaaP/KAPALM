@@ -1,0 +1,1572 @@
+{
+ "article_id": "fake_gossipcop-8542451981",
+ "label": "fake",
+ "nodes": [
+  {
+   "id": 0,
+   "qid": "INTERACTION",
+   "name": "INTERACTION",
+   "type": "interaction"
+  },
+  {
+   "id": 1,
+   "qid": "Q212064",
+   "name": "Channing Tatum",
+   "type": "entity"
+  },
+  {
+   "id": 2,
+   "qid": "Q232708",
+   "name": "Jenna Dewan",
+   "type": "entity"
+  },
+  {
+   "id": 3,
+   "qid": "Q536811",
+   "name": "Dance Flick",
+   "type": "entity"
+  },
+  {
+   "id": 4,
+   "qid": "Q577034",
+   "name": "Laconic phrase",
+   "type": "entity"
+  },
+  {
+   "id": 5,
+   "qid": "Q957076",
+   "name": "The World of Null-A",
+   "type": "entity"
+  },
+  {
+   "id": 6,
+   "qid": "Q209330",
+   "name": "Instagram",
+   "type": "entity"
+  },
+  {
+   "id": 7,
+   "qid": "Q19840926",
+   "name": "Tie the Knot (TV series)",
+   "type": "entity"
+  },
+  {
+   "id": 8,
+   "qid": "Q8030918",
+   "name": "Women's Health (magazine)",
+   "type": "entity"
+  },
+  {
+   "id": 9,
+   "qid": "Q30",
+   "name": "United States",
+   "type": "neighbour"
+  },
+  {
+   "id": 10,
+   "qid": "Q1860",
+   "name": "English language",
+   "type": "neighbour"
+  },
+  {
+   "id": 11,
+   "qid": "Q5",
+   "name": "Human",
+   "type": "neighbour"
+  },
+  {
+   "id": 12,
+   "qid": "Q33999",
+   "name": "Actor",
+   "type": "neighbour"
+  },
+  {
+   "id": 13,
+   "qid": "Q3282637",
+   "name": "Film producer",
+   "type": "neighbour"
+  },
+  {
+   "id": 14,
+   "qid": "Q5716684",
+   "name": "dancer",
+   "type": "neighbour"
+  },
+  {
+   "id": 15,
+   "qid": "Q10798782",
+   "name": "television actor",
+   "type": "neighbour"
+  },
+  {
+   "id": 16,
+   "qid": "Q10800557",
+   "name": "film actor",
+   "type": "neighbour"
+  },
+  {
+   "id": 17,
+   "qid": "Q30607974",
+   "name": "Smallfoot",
+   "type": "neighbour"
+  },
+  {
+   "id": 18,
+   "qid": "Q18814",
+   "name": "Jessie J",
+   "type": "neighbour"
+  },
+  {
+   "id": 19,
+   "qid": "Q79484",
+   "name": "Cullman",
+   "type": "neighbour"
+  },
+  {
+   "id": 20,
+   "qid": "Q214014",
+   "name": "21 Jump Street (film)",
+   "type": "neighbour"
+  },
+  {
+   "id": 21,
+   "qid": "Q227129",
+   "name": "Zoë Kravitz",
+   "type": "neighbour"
+  },
+  {
+   "id": 22,
+   "qid": "Q257235",
+   "name": "MTV Movie Award for Best Kiss",
+   "type": "neighbour"
+  },
+  {
+   "id": 23,
+   "qid": "Q522389",
+   "name": "The Vow",
+   "type": "neighbour"
+  },
+  {
+   "id": 24,
+   "qid": "Q604370",
+   "name": "Time 100",
+   "type": "neighbour"
+  },
+  {
+   "id": 25,
+   "qid": "Q607363",
+   "name": "This Is the End",
+   "type": "neighbour"
+  },
+  {
+   "id": 26,
+   "qid": "Q734036",
+   "name": "MTV Movie Award for Best Fight",
+   "type": "neighbour"
+  },
+  {
+   "id": 27,
+   "qid": "Q867138",
+   "name": "Dear John (2010 film)",
+   "type": "neighbour"
+  },
+  {
+   "id": 28,
+   "qid": "Q962236",
+   "name": "MTV Movie Award for Best Hero",
+   "type": "neighbour"
+  },
+  {
+   "id": 29,
+   "qid": "Q1161102",
+   "name": "MTV Movie Award for Best Jaw Dropping Moment",
+   "type": "neighbour"
+  },
+  {
+   "id": 30,
+   "qid": "Q1197932",
+   "name": "Magic Mike",
+   "type": "neighbour"
+  },
+  {
+   "id": 31,
+   "qid": "Q1540260",
+   "name": "A Guide to Recognizing Your Saints",
+   "type": "neighbour"
+  },
+  {
+   "id": 32,
+   "qid": "Q2294693",
+   "name": "Independent Spirit Award for Best Supporting Male",
+   "type": "neighbour"
+  },
+  {
+   "id": 33,
+   "qid": "Q2350772",
+   "name": "White House Down",
+   "type": "neighbour"
+  },
+  {
+   "id": 34,
+   "qid": "Q2405480",
+   "name": "voice actor",
+   "type": "neighbour"
+  },
+  {
+   "id": 35,
+   "qid": "Q2526255",
+   "name": "Film director",
+   "type": "neighbour"
+  },
+  {
+   "id": 36,
+   "qid": "Q3015661",
+   "name": "erotic dance",
+   "type": "neighbour"
+  },
+  {
+   "id": 37,
+   "qid": "Q4220900",
+   "name": "MTV Movie Award for Best On-Screen Duo",
+   "type": "neighbour"
+  },
+  {
+   "id": 38,
+   "qid": "Q4220901",
+   "name": "MTV Movie Award for Best Male Performance",
+   "type": "neighbour"
+  },
+  {
+   "id": 39,
+   "qid": "Q4610556",
+   "name": "Model (people)",
+   "type": "neighbour"
+  },
+  {
+   "id": 40,
+   "qid": "Q4927231",
+   "name": "Matthew",
+   "type": "neighbour"
+  },
+  {
+   "id": 41,
+   "qid": "Q5517387",
+   "name": "Gaither High School",
+   "type": "neighbour"
+  },
+  {
+   "id": 42,
+   "qid": "Q5569419",
+   "name": "Glenville State University",
+   "type": "neighbour"
+  },
+  {
+   "id": 43,
+   "qid": "Q6581097",
+   "name": "male",
+   "type": "neighbour"
+  },
+  {
+   "id": 44,
+   "qid": "Q7681703",
+   "name": "Tampa Catholic High School",
+   "type": "neighbour"
+  },
+  {
+   "id": 45,
+   "qid": "Q14861096",
+   "name": "Tatum",
+   "type": "neighbour"
+  },
+  {
+   "id": 46,
+   "qid": "Q15793895",
+   "name": "Channing",
+   "type": "neighbour"
+  },
+  {
+   "id": 47,
+   "qid": "Q16248866",
+   "name": "The Book of Life (2014 film)",
+   "type": "neighbour"
+  },
+  {
+   "id": 48,
+   "qid": "Q17011108",
+   "name": "Teen Choice Award for Choice Hissy Fit",
+   "type": "neighbour"
+  },
+  {
+   "id": 49,
+   "qid": "Q107353976",
+   "name": "Migo",
+   "type": "neighbour"
+  },
+  {
+   "id": 50,
+   "qid": "Q137342297",
+   "name": "Glenville State Pioneers football",
+   "type": "neighbour"
+  },
+  {
+   "id": 51,
+   "qid": "Q7612991",
+   "name": "Steve Kazee",
+   "type": "neighbour"
+  },
+  {
+   "id": 52,
+   "qid": "Q4614",
+   "name": "University of Southern California",
+   "type": "neighbour"
+  },
+  {
+   "id": 53,
+   "qid": "Q33486",
+   "name": "Hartford, Connecticut",
+   "type": "neighbour"
+  },
+  {
+   "id": 54,
+   "qid": "Q43845",
+   "name": "Businessperson",
+   "type": "neighbour"
+  },
+  {
+   "id": 55,
+   "qid": "Q2061957",
+   "name": "Lee",
+   "type": "neighbour"
+  },
+  {
+   "id": 56,
+   "qid": "Q5597042",
+   "name": "Grapevine High School",
+   "type": "neighbour"
+  },
+  {
+   "id": 57,
+   "qid": "Q6581072",
+   "name": "female",
+   "type": "neighbour"
+  },
+  {
+   "id": 58,
+   "qid": "Q7063463",
+   "name": "Notre Dame Preparatory School",
+   "type": "neighbour"
+  },
+  {
+   "id": 59,
+   "qid": "Q16643683",
+   "name": "Jenna",
+   "type": "neighbour"
+  },
+  {
+   "id": 60,
+   "qid": "Q22442757",
+   "name": "Darryll Dewan",
+   "type": "neighbour"
+  },
+  {
+   "id": 61,
+   "qid": "Q37453496",
+   "name": "Dewan",
+   "type": "neighbour"
+  },
+  {
+   "id": 62,
+   "qid": "Q310785",
+   "name": "Marlon Wayans",
+   "type": "neighbour"
+  },
+  {
+   "id": 63,
+   "qid": "Q323201",
+   "name": "Keenen Ivory Wayans",
+   "type": "neighbour"
+  },
+  {
+   "id": 64,
+   "qid": "Q370102",
+   "name": "Shawn Wayans",
+   "type": "neighbour"
+  },
+  {
+   "id": 65,
+   "qid": "Q517362",
+   "name": "Damien Dante Wayans",
+   "type": "neighbour"
+  },
+  {
+   "id": 66,
+   "qid": "Q60",
+   "name": "New York City",
+   "type": "neighbour"
+  },
+  {
+   "id": 67,
+   "qid": "Q11424",
+   "name": "Film",
+   "type": "neighbour"
+  },
+  {
+   "id": 68,
+   "qid": "Q157443",
+   "name": "Comedy film",
+   "type": "neighbour"
+  },
+  {
+   "id": 69,
+   "qid": "Q159846",
+   "name": "Paramount Pictures",
+   "type": "neighbour"
+  },
+  {
+   "id": 70,
+   "qid": "Q261812",
+   "name": "Drake Bell",
+   "type": "neighbour"
+  },
+  {
+   "id": 71,
+   "qid": "Q456199",
+   "name": "Kim Wayans",
+   "type": "neighbour"
+  },
+  {
+   "id": 72,
+   "qid": "Q522981",
+   "name": "Shoshana Bush",
+   "type": "neighbour"
+  },
+  {
+   "id": 73,
+   "qid": "Q622548",
+   "name": "Parody film",
+   "type": "neighbour"
+  },
+  {
+   "id": 74,
+   "qid": "Q723685",
+   "name": "Video on demand",
+   "type": "neighbour"
+  },
+  {
+   "id": 75,
+   "qid": "Q842256",
+   "name": "Musical film",
+   "type": "neighbour"
+  },
+  {
+   "id": 76,
+   "qid": "Q907311",
+   "name": "Netflix",
+   "type": "neighbour"
+  },
+  {
+   "id": 77,
+   "qid": "Q1111024",
+   "name": "MTV Films",
+   "type": "neighbour"
+  },
+  {
+   "id": 78,
+   "qid": "Q1138703",
+   "name": "Craig Wayans",
+   "type": "neighbour"
+  },
+  {
+   "id": 79,
+   "qid": "Q1158726",
+   "name": "Damon Wayans, Jr.",
+   "type": "neighbour"
+  },
+  {
+   "id": 80,
+   "qid": "Q1508008",
+   "name": "George O. Gore II",
+   "type": "neighbour"
+  },
+  {
+   "id": 81,
+   "qid": "Q1551917",
+   "name": "Mark Irwin",
+   "type": "neighbour"
+  },
+  {
+   "id": 82,
+   "qid": "Q1990727",
+   "name": "Essence Atkins",
+   "type": "neighbour"
+  },
+  {
+   "id": 83,
+   "qid": "Q20644796",
+   "name": "FSK 12",
+   "type": "neighbour"
+  },
+  {
+   "id": 84,
+   "qid": "Q22006653",
+   "name": "color",
+   "type": "neighbour"
+  },
+  {
+   "id": 85,
+   "qid": "Q23649983",
+   "name": "12",
+   "type": "neighbour"
+  },
+  {
+   "id": 86,
+   "qid": "Q23817729",
+   "name": "no age restriction",
+   "type": "neighbour"
+  },
+  {
+   "id": 87,
+   "qid": "Q23830577",
+   "name": "Category II",
+   "type": "neighbour"
+  },
+  {
+   "id": 88,
+   "qid": "Q56887459",
+   "name": "Suitable for a general audience, but not recommended for children under 7",
+   "type": "neighbour"
+  },
+  {
+   "id": 89,
+   "qid": "Q113459708",
+   "name": "Scott Hill",
+   "type": "neighbour"
+  },
+  {
+   "id": 90,
+   "qid": "Q640423",
+   "name": "brachylogy",
+   "type": "neighbour"
+  },
+  {
+   "id": 91,
+   "qid": "Q1920566",
+   "name": "answer",
+   "type": "neighbour"
+  },
+  {
+   "id": 92,
+   "qid": "Q11931074",
+   "name": "Laconia",
+   "type": "neighbour"
+  },
+  {
+   "id": 93,
+   "qid": "Q315059",
+   "name": "A. E. van Vogt",
+   "type": "neighbour"
+  },
+  {
+   "id": 94,
+   "qid": "Q8261",
+   "name": "Novel",
+   "type": "neighbour"
+  },
+  {
+   "id": 95,
+   "qid": "Q24925",
+   "name": "Science fiction",
+   "type": "neighbour"
+  },
+  {
+   "id": 96,
+   "qid": "Q1756332",
+   "name": "Simon &amp; Schuster",
+   "type": "neighbour"
+  },
+  {
+   "id": 97,
+   "qid": "Q2017697",
+   "name": "The Players of Null-A",
+   "type": "neighbour"
+  },
+  {
+   "id": 98,
+   "qid": "Q3008333",
+   "name": "Null-A",
+   "type": "neighbour"
+  },
+  {
+   "id": 99,
+   "qid": "Q7725634",
+   "name": "literary work",
+   "type": "neighbour"
+  },
+  {
+   "id": 100,
+   "qid": "Q115280877",
+   "name": "Retro Hugo Award for Best Novel",
+   "type": "neighbour"
+  },
+  {
+   "id": 101,
+   "qid": "Q120730686",
+   "name": "Q120730686",
+   "type": "neighbour"
+  },
+  {
+   "id": 102,
+   "qid": "Q126707650",
+   "name": "The World of Null-A",
+   "type": "neighbour"
+  },
+  {
+   "id": 103,
+   "qid": "Q35127",
+   "name": "website",
+   "type": "neighbour"
+  },
+  {
+   "id": 104,
+   "qid": "Q380",
+   "name": "Meta Platforms",
+   "type": "neighbour"
+  },
+  {
+   "id": 105,
+   "qid": "Q10314243",
+   "name": "Kevin Systrom",
+   "type": "neighbour"
+  },
+  {
+   "id": 106,
+   "qid": "Q10329947",
+   "name": "Mike Krieger",
+   "type": "neighbour"
+  },
+  {
+   "id": 107,
+   "qid": "Q141112289",
+   "name": "Q141112289",
+   "type": "neighbour"
+  },
+  {
+   "id": 108,
+   "qid": "Q62",
+   "name": "San Francisco",
+   "type": "neighbour"
+  },
+  {
+   "id": 109,
+   "qid": "Q94",
+   "name": "Android (operating system)",
+   "type": "neighbour"
+  },
+  {
+   "id": 110,
+   "qid": "Q48493",
+   "name": "IOS",
+   "type": "neighbour"
+  },
+  {
+   "id": 111,
+   "qid": "Q135288",
+   "name": "Microsoft Store",
+   "type": "neighbour"
+  },
+  {
+   "id": 112,
+   "qid": "Q173095",
+   "name": "digital photography",
+   "type": "neighbour"
+  },
+  {
+   "id": 113,
+   "qid": "Q178285",
+   "name": "freeware",
+   "type": "neighbour"
+  },
+  {
+   "id": 114,
+   "qid": "Q559856",
+   "name": "Video hosting service",
+   "type": "neighbour"
+  },
+  {
+   "id": 115,
+   "qid": "Q2721136",
+   "name": "image hosting service",
+   "type": "neighbour"
+  },
+  {
+   "id": 116,
+   "qid": "Q3220391",
+   "name": "Social networking service",
+   "type": "neighbour"
+  },
+  {
+   "id": 117,
+   "qid": "Q3238057",
+   "name": "proprietary license",
+   "type": "neighbour"
+  },
+  {
+   "id": 118,
+   "qid": "Q4202064",
+   "name": "publishing platform",
+   "type": "neighbour"
+  },
+  {
+   "id": 119,
+   "qid": "Q4885200",
+   "name": "Windows Phone",
+   "type": "neighbour"
+  },
+  {
+   "id": 120,
+   "qid": "Q6576792",
+   "name": "online community",
+   "type": "neighbour"
+  },
+  {
+   "id": 121,
+   "qid": "Q6967267",
+   "name": "Category:Instagram",
+   "type": "neighbour"
+  },
+  {
+   "id": 122,
+   "qid": "Q13107244",
+   "name": "Template:Instagram",
+   "type": "neighbour"
+  },
+  {
+   "id": 123,
+   "qid": "Q14167874",
+   "name": "artist's portfolio",
+   "type": "neighbour"
+  },
+  {
+   "id": 124,
+   "qid": "Q18168774",
+   "name": "Windows 10",
+   "type": "neighbour"
+  },
+  {
+   "id": 125,
+   "qid": "Q18845397",
+   "name": "Windows 10 Mobile",
+   "type": "neighbour"
+  },
+  {
+   "id": 126,
+   "qid": "Q20923490",
+   "name": "multiple languages",
+   "type": "neighbour"
+  },
+  {
+   "id": 127,
+   "qid": "Q41689793",
+   "name": "Q41689793",
+   "type": "neighbour"
+  },
+  {
+   "id": 128,
+   "qid": "Q50423863",
+   "name": "copyrighted",
+   "type": "neighbour"
+  },
+  {
+   "id": 129,
+   "qid": "Q62687079",
+   "name": "Proxima Nova",
+   "type": "neighbour"
+  },
+  {
+   "id": 130,
+   "qid": "Q66439731",
+   "name": "access restriction",
+   "type": "neighbour"
+  },
+  {
+   "id": 131,
+   "qid": "Q99763488",
+   "name": "root detection",
+   "type": "neighbour"
+  },
+  {
+   "id": 132,
+   "qid": "Q100691575",
+   "name": "Digital Services Act",
+   "type": "neighbour"
+  },
+  {
+   "id": 133,
+   "qid": "Q107269746",
+   "name": "Q107269746",
+   "type": "neighbour"
+  },
+  {
+   "id": 134,
+   "qid": "Q118140435",
+   "name": "very large online platform",
+   "type": "neighbour"
+  },
+  {
+   "id": 135,
+   "qid": "Q123653432",
+   "name": "Instagram",
+   "type": "neighbour"
+  },
+  {
+   "id": 136,
+   "qid": "Q140088178",
+   "name": "Template:Instagram navbox",
+   "type": "neighbour"
+  },
+  {
+   "id": 137,
+   "qid": "Q865",
+   "name": "Taiwan",
+   "type": "neighbour"
+  },
+  {
+   "id": 138,
+   "qid": "Q257766",
+   "name": "Cheryl Yang",
+   "type": "neighbour"
+  },
+  {
+   "id": 139,
+   "qid": "Q703248",
+   "name": "Sanlih E-Television",
+   "type": "neighbour"
+  },
+  {
+   "id": 140,
+   "qid": "Q727694",
+   "name": "Standard Chinese",
+   "type": "neighbour"
+  },
+  {
+   "id": 141,
+   "qid": "Q5398426",
+   "name": "television series",
+   "type": "neighbour"
+  },
+  {
+   "id": 142,
+   "qid": "Q1065024",
+   "name": "Hearst Corporation",
+   "type": "neighbour"
+  },
+  {
+   "id": 143,
+   "qid": "Q1055",
+   "name": "Hamburg",
+   "type": "neighbour"
+  },
+  {
+   "id": 144,
+   "qid": "Q41298",
+   "name": "Magazine",
+   "type": "neighbour"
+  },
+  {
+   "id": 145,
+   "qid": "Q751041",
+   "name": "Alliance for Audited Media",
+   "type": "neighbour"
+  },
+  {
+   "id": 146,
+   "qid": "Q1059863",
+   "name": "women's magazine",
+   "type": "neighbour"
+  },
+  {
+   "id": 147,
+   "qid": "Q6545508",
+   "name": "lifestyle magazine",
+   "type": "neighbour"
+  },
+  {
+   "id": 148,
+   "qid": "Q7356442",
+   "name": "Rodale, Inc.",
+   "type": "neighbour"
+  },
+  {
+   "id": 149,
+   "qid": "Q122938552",
+   "name": "JournalList",
+   "type": "neighbour"
+  }
+ ],
+ "edges": [
+  [
+   0,
+   1
+  ],
+  [
+   0,
+   2
+  ],
+  [
+   0,
+   3
+  ],
+  [
+   0,
+   4
+  ],
+  [
+   0,
+   5
+  ],
+  [
+   0,
+   6
+  ],
+  [
+   0,
+   7
+  ],
+  [
+   0,
+   8
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   9
+  ],
+  [
+   1,
+   10
+  ],
+  [
+   1,
+   11
+  ],
+  [
+   1,
+   12
+  ],
+  [
+   1,
+   13
+  ],
+  [
+   1,
+   14
+  ],
+  [
+   1,
+   15
+  ],
+  [
+   1,
+   16
+  ],
+  [
+   1,
+   17
+  ],
+  [
+   1,
+   18
+  ],
+  [
+   1,
+   19
+  ],
+  [
+   1,
+   20
+  ],
+  [
+   1,
+   21
+  ],
+  [
+   1,
+   22
+  ],
+  [
+   1,
+   23
+  ],
+  [
+   1,
+   24
+  ],
+  [
+   1,
+   25
+  ],
+  [
+   1,
+   26
+  ],
+  [
+   1,
+   27
+  ],
+  [
+   1,
+   28
+  ],
+  [
+   1,
+   29
+  ],
+  [
+   1,
+   30
+  ],
+  [
+   1,
+   31
+  ],
+  [
+   1,
+   32
+  ],
+  [
+   1,
+   33
+  ],
+  [
+   1,
+   34
+  ],
+  [
+   1,
+   35
+  ],
+  [
+   1,
+   36
+  ],
+  [
+   1,
+   37
+  ],
+  [
+   1,
+   38
+  ],
+  [
+   1,
+   39
+  ],
+  [
+   1,
+   40
+  ],
+  [
+   1,
+   41
+  ],
+  [
+   1,
+   42
+  ],
+  [
+   1,
+   43
+  ],
+  [
+   1,
+   44
+  ],
+  [
+   1,
+   45
+  ],
+  [
+   1,
+   46
+  ],
+  [
+   1,
+   47
+  ],
+  [
+   1,
+   48
+  ],
+  [
+   1,
+   49
+  ],
+  [
+   1,
+   50
+  ],
+  [
+   2,
+   9
+  ],
+  [
+   2,
+   10
+  ],
+  [
+   2,
+   11
+  ],
+  [
+   2,
+   12
+  ],
+  [
+   2,
+   13
+  ],
+  [
+   2,
+   14
+  ],
+  [
+   2,
+   15
+  ],
+  [
+   2,
+   16
+  ],
+  [
+   2,
+   51
+  ],
+  [
+   2,
+   52
+  ],
+  [
+   2,
+   53
+  ],
+  [
+   2,
+   54
+  ],
+  [
+   2,
+   55
+  ],
+  [
+   2,
+   56
+  ],
+  [
+   2,
+   57
+  ],
+  [
+   2,
+   58
+  ],
+  [
+   2,
+   59
+  ],
+  [
+   2,
+   60
+  ],
+  [
+   2,
+   61
+  ],
+  [
+   3,
+   9
+  ],
+  [
+   3,
+   10
+  ],
+  [
+   3,
+   62
+  ],
+  [
+   3,
+   63
+  ],
+  [
+   3,
+   64
+  ],
+  [
+   3,
+   65
+  ],
+  [
+   3,
+   66
+  ],
+  [
+   3,
+   67
+  ],
+  [
+   3,
+   68
+  ],
+  [
+   3,
+   69
+  ],
+  [
+   3,
+   70
+  ],
+  [
+   3,
+   71
+  ],
+  [
+   3,
+   72
+  ],
+  [
+   3,
+   73
+  ],
+  [
+   3,
+   74
+  ],
+  [
+   3,
+   75
+  ],
+  [
+   3,
+   76
+  ],
+  [
+   3,
+   77
+  ],
+  [
+   3,
+   78
+  ],
+  [
+   3,
+   79
+  ],
+  [
+   3,
+   80
+  ],
+  [
+   3,
+   81
+  ],
+  [
+   3,
+   82
+  ],
+  [
+   3,
+   83
+  ],
+  [
+   3,
+   84
+  ],
+  [
+   3,
+   85
+  ],
+  [
+   3,
+   86
+  ],
+  [
+   3,
+   87
+  ],
+  [
+   3,
+   88
+  ],
+  [
+   3,
+   89
+  ],
+  [
+   4,
+   90
+  ],
+  [
+   4,
+   91
+  ],
+  [
+   4,
+   92
+  ],
+  [
+   5,
+   9
+  ],
+  [
+   5,
+   10
+  ],
+  [
+   5,
+   93
+  ],
+  [
+   5,
+   94
+  ],
+  [
+   5,
+   95
+  ],
+  [
+   5,
+   96
+  ],
+  [
+   5,
+   97
+  ],
+  [
+   5,
+   98
+  ],
+  [
+   5,
+   99
+  ],
+  [
+   5,
+   100
+  ],
+  [
+   5,
+   101
+  ],
+  [
+   5,
+   102
+  ],
+  [
+   6,
+   9
+  ],
+  [
+   6,
+   103
+  ],
+  [
+   6,
+   104
+  ],
+  [
+   6,
+   105
+  ],
+  [
+   6,
+   106
+  ],
+  [
+   6,
+   107
+  ],
+  [
+   6,
+   108
+  ],
+  [
+   6,
+   109
+  ],
+  [
+   6,
+   110
+  ],
+  [
+   6,
+   111
+  ],
+  [
+   6,
+   112
+  ],
+  [
+   6,
+   113
+  ],
+  [
+   6,
+   114
+  ],
+  [
+   6,
+   115
+  ],
+  [
+   6,
+   116
+  ],
+  [
+   6,
+   117
+  ],
+  [
+   6,
+   118
+  ],
+  [
+   6,
+   119
+  ],
+  [
+   6,
+   120
+  ],
+  [
+   6,
+   121
+  ],
+  [
+   6,
+   122
+  ],
+  [
+   6,
+   123
+  ],
+  [
+   6,
+   124
+  ],
+  [
+   6,
+   125
+  ],
+  [
+   6,
+   126
+  ],
+  [
+   6,
+   127
+  ],
+  [
+   6,
+   128
+  ],
+  [
+   6,
+   129
+  ],
+  [
+   6,
+   130
+  ],
+  [
+   6,
+   131
+  ],
+  [
+   6,
+   132
+  ],
+  [
+   6,
+   133
+  ],
+  [
+   6,
+   134
+  ],
+  [
+   6,
+   135
+  ],
+  [
+   6,
+   136
+  ],
+  [
+   7,
+   137
+  ],
+  [
+   7,
+   138
+  ],
+  [
+   7,
+   139
+  ],
+  [
+   7,
+   140
+  ],
+  [
+   7,
+   141
+  ],
+  [
+   8,
+   9
+  ],
+  [
+   8,
+   10
+  ],
+  [
+   8,
+   103
+  ],
+  [
+   8,
+   142
+  ],
+  [
+   8,
+   143
+  ],
+  [
+   8,
+   144
+  ],
+  [
+   8,
+   145
+  ],
+  [
+   8,
+   146
+  ],
+  [
+   8,
+   147
+  ],
+  [
+   8,
+   148
+  ],
+  [
+   8,
+   149
+  ]
+ ]
+}

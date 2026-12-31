@@ -1,0 +1,9 @@
+,2,4,8,16,100
+always fake,0.775,0.773,0.773,0.773,0.784
+random (class prior),0.522,0.603,0.619,0.605,0.6
+number of entities,0.677,0.765,0.79,0.799,0.818
+"size of G (nodes, edges)",0.68,0.746,0.78,0.779,0.809
+"size of G' (nodes, edges)",0.671,0.768,0.781,0.778,0.812
+number of entities (balanced),0.677,0.728,0.744,0.766,0.77
+"size of G (nodes, edges) (balanced)",0.68,0.719,0.747,0.721,0.715
+"size of G' (nodes, edges) (balanced)",0.671,0.747,0.73,0.693,0.697

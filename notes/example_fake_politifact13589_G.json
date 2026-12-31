@@ -1,0 +1,1474 @@
+{
+ "article_id": "fake_politifact13589",
+ "label": "fake",
+ "nodes": [
+  {
+   "id": 0,
+   "qid": "INTERACTION",
+   "name": "INTERACTION",
+   "type": "interaction"
+  },
+  {
+   "id": 1,
+   "qid": "Q2393592",
+   "name": "Indosat Ooredoo",
+   "type": "entity"
+  },
+  {
+   "id": 2,
+   "qid": "Q12542",
+   "name": "Aztec",
+   "type": "entity"
+  },
+  {
+   "id": 3,
+   "qid": "Q1493154",
+   "name": "Akan religion",
+   "type": "entity"
+  },
+  {
+   "id": 4,
+   "qid": "Q1125473",
+   "name": "Positif (magazine)",
+   "type": "entity"
+  },
+  {
+   "id": 5,
+   "qid": "Q579485",
+   "name": "Pearl Drums",
+   "type": "entity"
+  },
+  {
+   "id": 6,
+   "qid": "Q3499308",
+   "name": "Debit card cashback",
+   "type": "entity"
+  },
+  {
+   "id": 7,
+   "qid": "Q178440",
+   "name": "Dari language",
+   "type": "entity"
+  },
+  {
+   "id": 8,
+   "qid": "Q524158",
+   "name": "Kami",
+   "type": "entity"
+  },
+  {
+   "id": 9,
+   "qid": "Q80344",
+   "name": "Mount Olympus",
+   "type": "entity"
+  },
+  {
+   "id": 10,
+   "qid": "Q177998",
+   "name": "Agar",
+   "type": "entity"
+  },
+  {
+   "id": 11,
+   "qid": "Q4830453",
+   "name": "Business",
+   "type": "neighbour"
+  },
+  {
+   "id": 12,
+   "qid": "Q919935",
+   "name": "Ooredoo",
+   "type": "neighbour"
+  },
+  {
+   "id": 13,
+   "qid": "Q252",
+   "name": "Indonesia",
+   "type": "neighbour"
+  },
+  {
+   "id": 14,
+   "qid": "Q3630",
+   "name": "Jakarta",
+   "type": "neighbour"
+  },
+  {
+   "id": 15,
+   "qid": "Q13677",
+   "name": "New York Stock Exchange",
+   "type": "neighbour"
+  },
+  {
+   "id": 16,
+   "qid": "Q582418",
+   "name": "ITT Corporation",
+   "type": "neighbour"
+  },
+  {
+   "id": 17,
+   "qid": "Q891723",
+   "name": "public company",
+   "type": "neighbour"
+  },
+  {
+   "id": 18,
+   "qid": "Q1661737",
+   "name": "Indonesia Stock Exchange",
+   "type": "neighbour"
+  },
+  {
+   "id": 19,
+   "qid": "Q2401742",
+   "name": "telecommunications industry",
+   "type": "neighbour"
+  },
+  {
+   "id": 20,
+   "qid": "Q10043197",
+   "name": "Kategori:Indosat Ooredoo Hutchison",
+   "type": "neighbour"
+  },
+  {
+   "id": 21,
+   "qid": "Q56598901",
+   "name": "mobile phone industry",
+   "type": "neighbour"
+  },
+  {
+   "id": 22,
+   "qid": "Q91417950",
+   "name": "Perseroan Terbuka",
+   "type": "neighbour"
+  },
+  {
+   "id": 23,
+   "qid": "Q96472425",
+   "name": "infrastructure industry",
+   "type": "neighbour"
+  },
+  {
+   "id": 24,
+   "qid": "Q19219752",
+   "name": "Meyers Konversations-Lexikon, 4th edition (1885–1890)",
+   "type": "neighbour"
+  },
+  {
+   "id": 25,
+   "qid": "Q19180675",
+   "name": "Small Brockhaus and Efron Encyclopedic Dictionary",
+   "type": "neighbour"
+  },
+  {
+   "id": 26,
+   "qid": "Q3181656",
+   "name": "The Nuttall Encyclopædia",
+   "type": "neighbour"
+  },
+  {
+   "id": 27,
+   "qid": "Q6173448",
+   "name": "Wikipedia:Vital articles/Level/4",
+   "type": "neighbour"
+  },
+  {
+   "id": 28,
+   "qid": "Q13028710",
+   "name": "Belarusian encyclopedia",
+   "type": "neighbour"
+  },
+  {
+   "id": 29,
+   "qid": "Q16082057",
+   "name": "The New Student's Reference Work",
+   "type": "neighbour"
+  },
+  {
+   "id": 30,
+   "qid": "Q13703",
+   "name": "Mesoamerica",
+   "type": "neighbour"
+  },
+  {
+   "id": 31,
+   "qid": "Q8432",
+   "name": "Civilization",
+   "type": "neighbour"
+  },
+  {
+   "id": 32,
+   "qid": "Q119094",
+   "name": "Human sacrifice",
+   "type": "neighbour"
+  },
+  {
+   "id": 33,
+   "qid": "Q208008",
+   "name": "cocoa bean",
+   "type": "neighbour"
+  },
+  {
+   "id": 34,
+   "qid": "Q302556",
+   "name": "The Catholic Encyclopedia",
+   "type": "neighbour"
+  },
+  {
+   "id": 35,
+   "qid": "Q602358",
+   "name": "Brockhaus and Efron Encyclopedic Dictionary",
+   "type": "neighbour"
+  },
+  {
+   "id": 36,
+   "qid": "Q750176",
+   "name": "chinampa",
+   "type": "neighbour"
+  },
+  {
+   "id": 37,
+   "qid": "Q867541",
+   "name": "Encyclopædia Britannica 11th edition",
+   "type": "neighbour"
+  },
+  {
+   "id": 38,
+   "qid": "Q2362871",
+   "name": "history of the Aztecs",
+   "type": "neighbour"
+  },
+  {
+   "id": 39,
+   "qid": "Q4204501",
+   "name": "historical ethnic group",
+   "type": "neighbour"
+  },
+  {
+   "id": 40,
+   "qid": "Q5460604",
+   "name": "Wikipedia:List of articles all languages should have",
+   "type": "neighbour"
+  },
+  {
+   "id": 41,
+   "qid": "Q6215340",
+   "name": "Category:Aztec",
+   "type": "neighbour"
+  },
+  {
+   "id": 42,
+   "qid": "Q8282190",
+   "name": "Category:Aztec people",
+   "type": "neighbour"
+  },
+  {
+   "id": 43,
+   "qid": "Q20078554",
+   "name": "Great Soviet Encyclopedia (1926–1947)",
+   "type": "neighbour"
+  },
+  {
+   "id": 44,
+   "qid": "Q20096917",
+   "name": "Encyclopædia Britannica Ninth Edition",
+   "type": "neighbour"
+  },
+  {
+   "id": 45,
+   "qid": "Q105620744",
+   "name": "Quachtli",
+   "type": "neighbour"
+  },
+  {
+   "id": 46,
+   "qid": "Q132891762",
+   "name": "Portal:Astecas",
+   "type": "neighbour"
+  },
+  {
+   "id": 47,
+   "qid": "Q9174",
+   "name": "Religion",
+   "type": "neighbour"
+  },
+  {
+   "id": 48,
+   "qid": "Q28026",
+   "name": "Akan",
+   "type": "neighbour"
+  },
+  {
+   "id": 49,
+   "qid": "Q111725591",
+   "name": "Akan culture",
+   "type": "neighbour"
+  },
+  {
+   "id": 50,
+   "qid": "Q142",
+   "name": "France",
+   "type": "neighbour"
+  },
+  {
+   "id": 51,
+   "qid": "Q1168654",
+   "name": "Michel Ciment",
+   "type": "neighbour"
+  },
+  {
+   "id": 52,
+   "qid": "Q90",
+   "name": "Paris",
+   "type": "neighbour"
+  },
+  {
+   "id": 53,
+   "qid": "Q150",
+   "name": "French language",
+   "type": "neighbour"
+  },
+  {
+   "id": 54,
+   "qid": "Q11424",
+   "name": "Film",
+   "type": "neighbour"
+  },
+  {
+   "id": 55,
+   "qid": "Q41298",
+   "name": "magazine",
+   "type": "neighbour"
+  },
+  {
+   "id": 56,
+   "qid": "Q371467",
+   "name": "Scopus",
+   "type": "neighbour"
+  },
+  {
+   "id": 57,
+   "qid": "Q685935",
+   "name": "trade magazine",
+   "type": "neighbour"
+  },
+  {
+   "id": 58,
+   "qid": "Q2823584",
+   "name": "Actes Sud",
+   "type": "neighbour"
+  },
+  {
+   "id": 59,
+   "qid": "Q17",
+   "name": "Japan",
+   "type": "neighbour"
+  },
+  {
+   "id": 60,
+   "qid": "Q128309",
+   "name": "Drum kit",
+   "type": "neighbour"
+  },
+  {
+   "id": 61,
+   "qid": "Q170616",
+   "name": "Chiba",
+   "type": "neighbour"
+  },
+  {
+   "id": 62,
+   "qid": "Q1480166",
+   "name": "kabushiki gaisha",
+   "type": "neighbour"
+  },
+  {
+   "id": 63,
+   "qid": "Q55190325",
+   "name": "musical instrument manufacturing company",
+   "type": "neighbour"
+  },
+  {
+   "id": 64,
+   "qid": "Q7406919",
+   "name": "service",
+   "type": "neighbour"
+  },
+  {
+   "id": 65,
+   "qid": "Q889",
+   "name": "Afghanistan",
+   "type": "neighbour"
+  },
+  {
+   "id": 66,
+   "qid": "Q9168",
+   "name": "Persian language",
+   "type": "neighbour"
+  },
+  {
+   "id": 67,
+   "qid": "Q8196",
+   "name": "Arabic alphabet",
+   "type": "neighbour"
+  },
+  {
+   "id": 68,
+   "qid": "Q32389",
+   "name": "Zoroastrian Dari",
+   "type": "neighbour"
+  },
+  {
+   "id": 69,
+   "qid": "Q33742",
+   "name": "natural language",
+   "type": "neighbour"
+  },
+  {
+   "id": 70,
+   "qid": "Q539808",
+   "name": "subject–object–verb",
+   "type": "neighbour"
+  },
+  {
+   "id": 71,
+   "qid": "Q744068",
+   "name": "Persian alphabet",
+   "type": "neighbour"
+  },
+  {
+   "id": 72,
+   "qid": "Q1288568",
+   "name": "modern language",
+   "type": "neighbour"
+  },
+  {
+   "id": 73,
+   "qid": "Q1828555",
+   "name": "Arabic script",
+   "type": "neighbour"
+  },
+  {
+   "id": 74,
+   "qid": "Q4363761",
+   "name": "Pismennost dari",
+   "type": "neighbour"
+  },
+  {
+   "id": 75,
+   "qid": "Q8363277",
+   "name": "Category:Dari-language films",
+   "type": "neighbour"
+  },
+  {
+   "id": 76,
+   "qid": "Q10072004",
+   "name": "Category:Dari language",
+   "type": "neighbour"
+  },
+  {
+   "id": 77,
+   "qid": "Q20672086",
+   "name": "1 safe",
+   "type": "neighbour"
+  },
+  {
+   "id": 78,
+   "qid": "Q21663239",
+   "name": "Persian dialect",
+   "type": "neighbour"
+  },
+  {
+   "id": 79,
+   "qid": "Q29051546",
+   "name": "1 National",
+   "type": "neighbour"
+  },
+  {
+   "id": 80,
+   "qid": "Q56356571",
+   "name": "New Persian",
+   "type": "neighbour"
+  },
+  {
+   "id": 81,
+   "qid": "Q112898263",
+   "name": "WikiProject Intangible Cultural Heritage",
+   "type": "neighbour"
+  },
+  {
+   "id": 82,
+   "qid": "Q138302033",
+   "name": "Category:Dari-language music",
+   "type": "neighbour"
+  },
+  {
+   "id": 83,
+   "qid": "Q178885",
+   "name": "deity",
+   "type": "neighbour"
+  },
+  {
+   "id": 84,
+   "qid": "Q654361",
+   "name": "genius",
+   "type": "neighbour"
+  },
+  {
+   "id": 85,
+   "qid": "Q812767",
+   "name": "Shinto",
+   "type": "neighbour"
+  },
+  {
+   "id": 86,
+   "qid": "Q814158",
+   "name": "Japanese mythology",
+   "type": "neighbour"
+  },
+  {
+   "id": 87,
+   "qid": "Q3032312",
+   "name": "tutelary spirit",
+   "type": "neighbour"
+  },
+  {
+   "id": 88,
+   "qid": "Q3240847",
+   "name": "list of divinities in Japanese mythology",
+   "type": "neighbour"
+  },
+  {
+   "id": 89,
+   "qid": "Q3959372",
+   "name": "shen",
+   "type": "neighbour"
+  },
+  {
+   "id": 90,
+   "qid": "Q8737310",
+   "name": "Category:Shinto kami",
+   "type": "neighbour"
+  },
+  {
+   "id": 91,
+   "qid": "Q11588751",
+   "name": "shinzō",
+   "type": "neighbour"
+  },
+  {
+   "id": 92,
+   "qid": "Q11591025",
+   "name": "shinkai",
+   "type": "neighbour"
+  },
+  {
+   "id": 93,
+   "qid": "Q60994492",
+   "name": "amatsukami",
+   "type": "neighbour"
+  },
+  {
+   "id": 94,
+   "qid": "Q60995523",
+   "name": "kunitsukami",
+   "type": "neighbour"
+  },
+  {
+   "id": 95,
+   "qid": "Q97361976",
+   "name": "fictional kami",
+   "type": "neighbour"
+  },
+  {
+   "id": 96,
+   "qid": "Q41",
+   "name": "Greece",
+   "type": "neighbour"
+  },
+  {
+   "id": 97,
+   "qid": "Q520",
+   "name": "Olympus Mons",
+   "type": "neighbour"
+  },
+  {
+   "id": 98,
+   "qid": "Q8502",
+   "name": "mountain",
+   "type": "neighbour"
+  },
+  {
+   "id": 99,
+   "qid": "Q9259",
+   "name": "World Heritage Site",
+   "type": "neighbour"
+  },
+  {
+   "id": 100,
+   "qid": "Q17152",
+   "name": "Central Macedonia Region",
+   "type": "neighbour"
+  },
+  {
+   "id": 101,
+   "qid": "Q46169",
+   "name": "national park",
+   "type": "neighbour"
+  },
+  {
+   "id": 102,
+   "qid": "Q158454",
+   "name": "biosphere reserve",
+   "type": "neighbour"
+  },
+  {
+   "id": 103,
+   "qid": "Q208846",
+   "name": "Pieria Prefecture",
+   "type": "neighbour"
+  },
+  {
+   "id": 104,
+   "qid": "Q545768",
+   "name": "Mytikas",
+   "type": "neighbour"
+  },
+  {
+   "id": 105,
+   "qid": "Q819979",
+   "name": "Mount Olympus",
+   "type": "neighbour"
+  },
+  {
+   "id": 106,
+   "qid": "Q1191622",
+   "name": "Special Area of Conservation",
+   "type": "neighbour"
+  },
+  {
+   "id": 107,
+   "qid": "Q1194369",
+   "name": "first ascent",
+   "type": "neighbour"
+  },
+  {
+   "id": 108,
+   "qid": "Q2463705",
+   "name": "Special Protection Area",
+   "type": "neighbour"
+  },
+  {
+   "id": 109,
+   "qid": "Q3322007",
+   "name": "Mont Olympe",
+   "type": "neighbour"
+  },
+  {
+   "id": 110,
+   "qid": "Q6907702",
+   "name": "WikiProject World Heritage Sites",
+   "type": "neighbour"
+  },
+  {
+   "id": 111,
+   "qid": "Q7465933",
+   "name": "Category:Mount Olympus",
+   "type": "neighbour"
+  },
+  {
+   "id": 112,
+   "qid": "Q8485907",
+   "name": "WikiProject Mythology",
+   "type": "neighbour"
+  },
+  {
+   "id": 113,
+   "qid": "Q8525023",
+   "name": "Olympus",
+   "type": "neighbour"
+  },
+  {
+   "id": 114,
+   "qid": "Q10729301",
+   "name": "WikiProject Protected areas",
+   "type": "neighbour"
+  },
+  {
+   "id": 115,
+   "qid": "Q10740384",
+   "name": "WikiProject Greece",
+   "type": "neighbour"
+  },
+  {
+   "id": 116,
+   "qid": "Q10802042",
+   "name": "WikiProject Mountains",
+   "type": "neighbour"
+  },
+  {
+   "id": 117,
+   "qid": "Q10859476",
+   "name": "WikiProject Greek mythology",
+   "type": "neighbour"
+  },
+  {
+   "id": 118,
+   "qid": "Q14683428",
+   "name": "Mount Olympus",
+   "type": "neighbour"
+  },
+  {
+   "id": 119,
+   "qid": "Q15069452",
+   "name": "Natura 2000 site",
+   "type": "neighbour"
+  },
+  {
+   "id": 120,
+   "qid": "Q16737558",
+   "name": "Elassona Municipality",
+   "type": "neighbour"
+  },
+  {
+   "id": 121,
+   "qid": "Q17635311",
+   "name": "Mont-Olympe Charleville-Mézières",
+   "type": "neighbour"
+  },
+  {
+   "id": 122,
+   "qid": "Q21905854",
+   "name": "Mount Olympus",
+   "type": "neighbour"
+  },
+  {
+   "id": 123,
+   "qid": "Q25392523",
+   "name": "Mount Olympus",
+   "type": "neighbour"
+  },
+  {
+   "id": 124,
+   "qid": "Q26208713",
+   "name": "WikiProject Classical Greece and Rome",
+   "type": "neighbour"
+  },
+  {
+   "id": 125,
+   "qid": "Q70054479",
+   "name": "Olympus",
+   "type": "neighbour"
+  },
+  {
+   "id": 126,
+   "qid": "Q83990474",
+   "name": "Category:Maps of Mount Olympus",
+   "type": "neighbour"
+  },
+  {
+   "id": 127,
+   "qid": "Q104224379",
+   "name": "Category:Views from Mount Olympus",
+   "type": "neighbour"
+  },
+  {
+   "id": 128,
+   "qid": "Q104594762",
+   "name": "Category:Views of Mount Olympus",
+   "type": "neighbour"
+  },
+  {
+   "id": 129,
+   "qid": "Q126937278",
+   "name": "Meyer’s Universum, Zweiter Band",
+   "type": "neighbour"
+  },
+  {
+   "id": 130,
+   "qid": "Q131375985",
+   "name": "ranelitto",
+   "type": "neighbour"
+  },
+  {
+   "id": 131,
+   "qid": "Q48",
+   "name": "Asia",
+   "type": "neighbour"
+  },
+  {
+   "id": 132,
+   "qid": "Q134219",
+   "name": "polysaccharide",
+   "type": "neighbour"
+  },
+  {
+   "id": 133,
+   "qid": "Q390697",
+   "name": "agarose",
+   "type": "neighbour"
+  },
+  {
+   "id": 134,
+   "qid": "Q2041543",
+   "name": "Otto's encyclopedia",
+   "type": "neighbour"
+  },
+  {
+   "id": 135,
+   "qid": "Q8485990",
+   "name": "WikiProject Food and drink",
+   "type": "neighbour"
+  },
+  {
+   "id": 136,
+   "qid": "Q10444284",
+   "name": "WikiProject Microbiology",
+   "type": "neighbour"
+  },
+  {
+   "id": 137,
+   "qid": "Q14944090",
+   "name": "WikiProject Southeast Asia",
+   "type": "neighbour"
+  },
+  {
+   "id": 138,
+   "qid": "Q15884583",
+   "name": "WikiProject Algae",
+   "type": "neighbour"
+  },
+  {
+   "id": 139,
+   "qid": "Q16005696",
+   "name": "Category:Agar",
+   "type": "neighbour"
+  },
+  {
+   "id": 140,
+   "qid": "Q25403900",
+   "name": "food ingredient",
+   "type": "neighbour"
+  },
+  {
+   "id": 141,
+   "qid": "Q48769336",
+   "name": "agaropectin",
+   "type": "neighbour"
+  },
+  {
+   "id": 142,
+   "qid": "Q117090054",
+   "name": "WikiProject Veganism and Vegetarianism",
+   "type": "neighbour"
+  }
+ ],
+ "edges": [
+  [
+   0,
+   1
+  ],
+  [
+   0,
+   2
+  ],
+  [
+   0,
+   3
+  ],
+  [
+   0,
+   4
+  ],
+  [
+   0,
+   5
+  ],
+  [
+   0,
+   6
+  ],
+  [
+   0,
+   7
+  ],
+  [
+   0,
+   8
+  ],
+  [
+   0,
+   9
+  ],
+  [
+   0,
+   10
+  ],
+  [
+   1,
+   11
+  ],
+  [
+   1,
+   12
+  ],
+  [
+   1,
+   13
+  ],
+  [
+   1,
+   14
+  ],
+  [
+   1,
+   15
+  ],
+  [
+   1,
+   16
+  ],
+  [
+   1,
+   17
+  ],
+  [
+   1,
+   18
+  ],
+  [
+   1,
+   19
+  ],
+  [
+   1,
+   20
+  ],
+  [
+   1,
+   21
+  ],
+  [
+   1,
+   22
+  ],
+  [
+   1,
+   23
+  ],
+  [
+   2,
+   24
+  ],
+  [
+   2,
+   25
+  ],
+  [
+   2,
+   26
+  ],
+  [
+   2,
+   27
+  ],
+  [
+   2,
+   28
+  ],
+  [
+   2,
+   29
+  ],
+  [
+   2,
+   30
+  ],
+  [
+   2,
+   31
+  ],
+  [
+   2,
+   32
+  ],
+  [
+   2,
+   33
+  ],
+  [
+   2,
+   34
+  ],
+  [
+   2,
+   35
+  ],
+  [
+   2,
+   36
+  ],
+  [
+   2,
+   37
+  ],
+  [
+   2,
+   38
+  ],
+  [
+   2,
+   39
+  ],
+  [
+   2,
+   40
+  ],
+  [
+   2,
+   41
+  ],
+  [
+   2,
+   42
+  ],
+  [
+   2,
+   43
+  ],
+  [
+   2,
+   44
+  ],
+  [
+   2,
+   45
+  ],
+  [
+   2,
+   46
+  ],
+  [
+   3,
+   47
+  ],
+  [
+   3,
+   48
+  ],
+  [
+   3,
+   49
+  ],
+  [
+   4,
+   50
+  ],
+  [
+   4,
+   51
+  ],
+  [
+   4,
+   52
+  ],
+  [
+   4,
+   53
+  ],
+  [
+   4,
+   54
+  ],
+  [
+   4,
+   55
+  ],
+  [
+   4,
+   56
+  ],
+  [
+   4,
+   57
+  ],
+  [
+   4,
+   58
+  ],
+  [
+   5,
+   11
+  ],
+  [
+   5,
+   59
+  ],
+  [
+   5,
+   60
+  ],
+  [
+   5,
+   61
+  ],
+  [
+   5,
+   62
+  ],
+  [
+   5,
+   63
+  ],
+  [
+   6,
+   64
+  ],
+  [
+   7,
+   65
+  ],
+  [
+   7,
+   66
+  ],
+  [
+   7,
+   67
+  ],
+  [
+   7,
+   68
+  ],
+  [
+   7,
+   69
+  ],
+  [
+   7,
+   70
+  ],
+  [
+   7,
+   71
+  ],
+  [
+   7,
+   72
+  ],
+  [
+   7,
+   73
+  ],
+  [
+   7,
+   74
+  ],
+  [
+   7,
+   75
+  ],
+  [
+   7,
+   76
+  ],
+  [
+   7,
+   77
+  ],
+  [
+   7,
+   78
+  ],
+  [
+   7,
+   79
+  ],
+  [
+   7,
+   80
+  ],
+  [
+   7,
+   81
+  ],
+  [
+   7,
+   82
+  ],
+  [
+   8,
+   24
+  ],
+  [
+   8,
+   83
+  ],
+  [
+   8,
+   84
+  ],
+  [
+   8,
+   85
+  ],
+  [
+   8,
+   86
+  ],
+  [
+   8,
+   87
+  ],
+  [
+   8,
+   88
+  ],
+  [
+   8,
+   89
+  ],
+  [
+   8,
+   90
+  ],
+  [
+   8,
+   91
+  ],
+  [
+   8,
+   92
+  ],
+  [
+   8,
+   93
+  ],
+  [
+   8,
+   94
+  ],
+  [
+   8,
+   95
+  ],
+  [
+   9,
+   24
+  ],
+  [
+   9,
+   25
+  ],
+  [
+   9,
+   26
+  ],
+  [
+   9,
+   27
+  ],
+  [
+   9,
+   29
+  ],
+  [
+   9,
+   96
+  ],
+  [
+   9,
+   97
+  ],
+  [
+   9,
+   98
+  ],
+  [
+   9,
+   99
+  ],
+  [
+   9,
+   100
+  ],
+  [
+   9,
+   101
+  ],
+  [
+   9,
+   102
+  ],
+  [
+   9,
+   103
+  ],
+  [
+   9,
+   104
+  ],
+  [
+   9,
+   105
+  ],
+  [
+   9,
+   106
+  ],
+  [
+   9,
+   107
+  ],
+  [
+   9,
+   108
+  ],
+  [
+   9,
+   109
+  ],
+  [
+   9,
+   110
+  ],
+  [
+   9,
+   111
+  ],
+  [
+   9,
+   112
+  ],
+  [
+   9,
+   113
+  ],
+  [
+   9,
+   114
+  ],
+  [
+   9,
+   115
+  ],
+  [
+   9,
+   116
+  ],
+  [
+   9,
+   117
+  ],
+  [
+   9,
+   118
+  ],
+  [
+   9,
+   119
+  ],
+  [
+   9,
+   120
+  ],
+  [
+   9,
+   121
+  ],
+  [
+   9,
+   122
+  ],
+  [
+   9,
+   123
+  ],
+  [
+   9,
+   124
+  ],
+  [
+   9,
+   125
+  ],
+  [
+   9,
+   126
+  ],
+  [
+   9,
+   127
+  ],
+  [
+   9,
+   128
+  ],
+  [
+   9,
+   129
+  ],
+  [
+   9,
+   130
+  ],
+  [
+   10,
+   24
+  ],
+  [
+   10,
+   25
+  ],
+  [
+   10,
+   28
+  ],
+  [
+   10,
+   131
+  ],
+  [
+   10,
+   132
+  ],
+  [
+   10,
+   133
+  ],
+  [
+   10,
+   134
+  ],
+  [
+   10,
+   135
+  ],
+  [
+   10,
+   136
+  ],
+  [
+   10,
+   137
+  ],
+  [
+   10,
+   138
+  ],
+  [
+   10,
+   139
+  ],
+  [
+   10,
+   140
+  ],
+  [
+   10,
+   141
+  ],
+  [
+   10,
+   142
+  ]
+ ]
+}

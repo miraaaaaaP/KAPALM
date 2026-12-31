@@ -1,0 +1,552 @@
+{
+ "article_id": "fake_gossipcop-1107520962",
+ "label": "fake",
+ "nodes": [
+  {
+   "id": 0,
+   "qid": "INTERACTION",
+   "name": "INTERACTION",
+   "type": "interaction"
+  },
+  {
+   "id": 1,
+   "qid": "Q19867926",
+   "name": "Chris Soules",
+   "type": "entity"
+  },
+  {
+   "id": 2,
+   "qid": "Q830215",
+   "name": "E!",
+   "type": "entity"
+  },
+  {
+   "id": 3,
+   "qid": "Q3108019",
+   "name": "Emergency 4: Global Fighters for Life",
+   "type": "entity"
+  },
+  {
+   "id": 4,
+   "qid": "Q185325",
+   "name": "Cardiopulmonary resuscitation",
+   "type": "entity"
+  },
+  {
+   "id": 5,
+   "qid": "Q30",
+   "name": "United States",
+   "type": "neighbour"
+  },
+  {
+   "id": 6,
+   "qid": "Q1860",
+   "name": "English language",
+   "type": "neighbour"
+  },
+  {
+   "id": 7,
+   "qid": "Q5",
+   "name": "Human",
+   "type": "neighbour"
+  },
+  {
+   "id": 8,
+   "qid": "Q339346",
+   "name": "Chris",
+   "type": "neighbour"
+  },
+  {
+   "id": 9,
+   "qid": "Q1136919",
+   "name": "Iowa State University",
+   "type": "neighbour"
+  },
+  {
+   "id": 10,
+   "qid": "Q1762861",
+   "name": "Arlington, Iowa",
+   "type": "neighbour"
+  },
+  {
+   "id": 11,
+   "qid": "Q6581097",
+   "name": "male",
+   "type": "neighbour"
+  },
+  {
+   "id": 12,
+   "qid": "Q27658988",
+   "name": "reality television participant",
+   "type": "neighbour"
+  },
+  {
+   "id": 13,
+   "qid": "Q37562640",
+   "name": "Soules",
+   "type": "neighbour"
+  },
+  {
+   "id": 14,
+   "qid": "Q724759",
+   "name": "NBCUniversal",
+   "type": "neighbour"
+  },
+  {
+   "id": 15,
+   "qid": "Q135832869",
+   "name": "Versant",
+   "type": "neighbour"
+  },
+  {
+   "id": 16,
+   "qid": "Q65",
+   "name": "Los Angeles",
+   "type": "neighbour"
+  },
+  {
+   "id": 17,
+   "qid": "Q13974",
+   "name": "NBC",
+   "type": "neighbour"
+  },
+  {
+   "id": 18,
+   "qid": "Q136538",
+   "name": "Telemundo",
+   "type": "neighbour"
+  },
+  {
+   "id": 19,
+   "qid": "Q248713",
+   "name": "USA Network",
+   "type": "neighbour"
+  },
+  {
+   "id": 20,
+   "qid": "Q561068",
+   "name": "specialty channel",
+   "type": "neighbour"
+  },
+  {
+   "id": 21,
+   "qid": "Q721830",
+   "name": "Pay television",
+   "type": "neighbour"
+  },
+  {
+   "id": 22,
+   "qid": "Q4707385",
+   "name": "Alan Mruvka",
+   "type": "neighbour"
+  },
+  {
+   "id": 23,
+   "qid": "Q5283796",
+   "name": "Diva",
+   "type": "neighbour"
+  },
+  {
+   "id": 24,
+   "qid": "Q5321351",
+   "name": "E! News",
+   "type": "neighbour"
+  },
+  {
+   "id": 25,
+   "qid": "Q6490861",
+   "name": "Larry Namer",
+   "type": "neighbour"
+  },
+  {
+   "id": 26,
+   "qid": "Q6935542",
+   "name": "NBC Universo",
+   "type": "neighbour"
+  },
+  {
+   "id": 27,
+   "qid": "Q6952747",
+   "name": "NBCUniversal Cable Entertainment",
+   "type": "neighbour"
+  },
+  {
+   "id": 28,
+   "qid": "Q7728611",
+   "name": "The Daily 10",
+   "type": "neighbour"
+  },
+  {
+   "id": 29,
+   "qid": "Q8357595",
+   "name": "Category:E!",
+   "type": "neighbour"
+  },
+  {
+   "id": 30,
+   "qid": "Q85793969",
+   "name": "Pop of the Morning",
+   "type": "neighbour"
+  },
+  {
+   "id": 31,
+   "qid": "Q183",
+   "name": "Germany",
+   "type": "neighbour"
+  },
+  {
+   "id": 32,
+   "qid": "Q1406",
+   "name": "Microsoft Windows",
+   "type": "neighbour"
+  },
+  {
+   "id": 33,
+   "qid": "Q7889",
+   "name": "Video game",
+   "type": "neighbour"
+  },
+  {
+   "id": 34,
+   "qid": "Q94933",
+   "name": "Take-Two Interactive",
+   "type": "neighbour"
+  },
+  {
+   "id": 35,
+   "qid": "Q208189",
+   "name": "real-time strategy",
+   "type": "neighbour"
+  },
+  {
+   "id": 36,
+   "qid": "Q208850",
+   "name": "single-player video game",
+   "type": "neighbour"
+  },
+  {
+   "id": 37,
+   "qid": "Q269415",
+   "name": "Digital distribution",
+   "type": "neighbour"
+  },
+  {
+   "id": 38,
+   "qid": "Q337535",
+   "name": "Steam (software)",
+   "type": "neighbour"
+  },
+  {
+   "id": 39,
+   "qid": "Q3737422",
+   "name": "FX Interactive",
+   "type": "neighbour"
+  },
+  {
+   "id": 40,
+   "qid": "Q6895044",
+   "name": "multiplayer video game",
+   "type": "neighbour"
+  },
+  {
+   "id": 41,
+   "qid": "Q14915515",
+   "name": "PEGI 12",
+   "type": "neighbour"
+  },
+  {
+   "id": 42,
+   "qid": "Q14920392",
+   "name": "USK 12",
+   "type": "neighbour"
+  },
+  {
+   "id": 43,
+   "qid": "Q11190",
+   "name": "Medicine",
+   "type": "neighbour"
+  },
+  {
+   "id": 44,
+   "qid": "Q133981",
+   "name": "First aid",
+   "type": "neighbour"
+  },
+  {
+   "id": 45,
+   "qid": "Q286949",
+   "name": "airway management",
+   "type": "neighbour"
+  },
+  {
+   "id": 46,
+   "qid": "Q679690",
+   "name": "Intensive care medicine",
+   "type": "neighbour"
+  },
+  {
+   "id": 47,
+   "qid": "Q954202",
+   "name": "Defibrillation",
+   "type": "neighbour"
+  },
+  {
+   "id": 48,
+   "qid": "Q2861470",
+   "name": "Emergency medicine",
+   "type": "neighbour"
+  },
+  {
+   "id": 49,
+   "qid": "Q2990704",
+   "name": "chest  compression",
+   "type": "neighbour"
+  },
+  {
+   "id": 50,
+   "qid": "Q5491454",
+   "name": "Resuscitation",
+   "type": "neighbour"
+  },
+  {
+   "id": 51,
+   "qid": "Q7012562",
+   "name": "Category:Cardiopulmonary resuscitation",
+   "type": "neighbour"
+  },
+  {
+   "id": 52,
+   "qid": "Q23671759",
+   "name": "resuscitation",
+   "type": "neighbour"
+  },
+  {
+   "id": 53,
+   "qid": "Q23807837",
+   "name": "mouth-to-mouth resuscitation",
+   "type": "neighbour"
+  }
+ ],
+ "edges": [
+  [
+   0,
+   1
+  ],
+  [
+   0,
+   2
+  ],
+  [
+   0,
+   3
+  ],
+  [
+   0,
+   4
+  ],
+  [
+   1,
+   5
+  ],
+  [
+   1,
+   6
+  ],
+  [
+   1,
+   7
+  ],
+  [
+   1,
+   8
+  ],
+  [
+   1,
+   9
+  ],
+  [
+   1,
+   10
+  ],
+  [
+   1,
+   11
+  ],
+  [
+   1,
+   12
+  ],
+  [
+   1,
+   13
+  ],
+  [
+   2,
+   5
+  ],
+  [
+   2,
+   6
+  ],
+  [
+   2,
+   14
+  ],
+  [
+   2,
+   15
+  ],
+  [
+   2,
+   16
+  ],
+  [
+   2,
+   17
+  ],
+  [
+   2,
+   18
+  ],
+  [
+   2,
+   19
+  ],
+  [
+   2,
+   20
+  ],
+  [
+   2,
+   21
+  ],
+  [
+   2,
+   22
+  ],
+  [
+   2,
+   23
+  ],
+  [
+   2,
+   24
+  ],
+  [
+   2,
+   25
+  ],
+  [
+   2,
+   26
+  ],
+  [
+   2,
+   27
+  ],
+  [
+   2,
+   28
+  ],
+  [
+   2,
+   29
+  ],
+  [
+   2,
+   30
+  ],
+  [
+   3,
+   31
+  ],
+  [
+   3,
+   32
+  ],
+  [
+   3,
+   33
+  ],
+  [
+   3,
+   34
+  ],
+  [
+   3,
+   35
+  ],
+  [
+   3,
+   36
+  ],
+  [
+   3,
+   37
+  ],
+  [
+   3,
+   38
+  ],
+  [
+   3,
+   39
+  ],
+  [
+   3,
+   40
+  ],
+  [
+   3,
+   41
+  ],
+  [
+   3,
+   42
+  ],
+  [
+   4,
+   43
+  ],
+  [
+   4,
+   44
+  ],
+  [
+   4,
+   45
+  ],
+  [
+   4,
+   46
+  ],
+  [
+   4,
+   47
+  ],
+  [
+   4,
+   48
+  ],
+  [
+   4,
+   49
+  ],
+  [
+   4,
+   50
+  ],
+  [
+   4,
+   51
+  ],
+  [
+   4,
+   52
+  ],
+  [
+   4,
+   53
+  ]
+ ]
+}

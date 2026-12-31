@@ -1,0 +1,82 @@
+{
+ "article_id": "fake_politifact14273",
+ "label": "fake",
+ "nodes": [
+  {
+   "id": 0,
+   "qid": "INTERACTION",
+   "name": "INTERACTION",
+   "type": "interaction"
+  },
+  {
+   "id": 1,
+   "qid": "Q2734496",
+   "name": "Hidden &amp; Dangerous",
+   "type": "entity"
+  },
+  {
+   "id": 2,
+   "qid": "Q55076544",
+   "name": "Cyanide",
+   "type": "entity"
+  },
+  {
+   "id": 3,
+   "qid": "Q170430",
+   "name": "Predation",
+   "type": "entity"
+  },
+  {
+   "id": 4,
+   "qid": "Q1364862",
+   "name": "The Big Issue",
+   "type": "entity"
+  },
+  {
+   "id": 5,
+   "qid": "Q1860",
+   "name": "English language",
+   "type": "neighbour"
+  },
+  {
+   "id": 6,
+   "qid": "Q867541",
+   "name": "Encyclopædia Britannica 11th edition",
+   "type": "neighbour"
+  }
+ ],
+ "edges": [
+  [
+   0,
+   1
+  ],
+  [
+   0,
+   2
+  ],
+  [
+   0,
+   3
+  ],
+  [
+   0,
+   4
+  ],
+  [
+   1,
+   5
+  ],
+  [
+   2,
+   6
+  ],
+  [
+   3,
+   6
+  ],
+  [
+   4,
+   5
+  ]
+ ]
+}

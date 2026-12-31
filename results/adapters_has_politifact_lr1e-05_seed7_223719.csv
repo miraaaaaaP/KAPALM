@@ -1,0 +1,2 @@
+loss,f1_fake,acc,f1_macro,pred_fake_share,mode,fold,best_epoch,epochs_run,always_fake_f1,lr_adapter,lr_rest,n_train
+0.314495712518692,0.9142857142857143,0.881578947368421,0.8613981762917933,0.75,has,0,15,23,0.7741935483870968,1e-05,1e-05,300

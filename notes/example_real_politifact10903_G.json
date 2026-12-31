@@ -1,0 +1,1558 @@
+{
+ "article_id": "real_politifact10903",
+ "label": "real",
+ "nodes": [
+  {
+   "id": 0,
+   "qid": "INTERACTION",
+   "name": "INTERACTION",
+   "type": "interaction"
+  },
+  {
+   "id": 1,
+   "qid": "Q191",
+   "name": "Estonia",
+   "type": "entity"
+  },
+  {
+   "id": 2,
+   "qid": "Q8268",
+   "name": "Eurozone",
+   "type": "entity"
+  },
+  {
+   "id": 3,
+   "qid": "Q220849",
+   "name": "Digital signature",
+   "type": "entity"
+  },
+  {
+   "id": 4,
+   "qid": "Q217197",
+   "name": "European debt crisis",
+   "type": "entity"
+  },
+  {
+   "id": 5,
+   "qid": "Q211017",
+   "name": "E-government",
+   "type": "entity"
+  },
+  {
+   "id": 6,
+   "qid": "Q173302",
+   "name": "Estonians",
+   "type": "entity"
+  },
+  {
+   "id": 7,
+   "qid": "Q565",
+   "name": "Wikimedia Commons",
+   "type": "entity"
+  },
+  {
+   "id": 8,
+   "qid": "Q179222",
+   "name": "Income tax",
+   "type": "entity"
+  },
+  {
+   "id": 9,
+   "qid": "Q159579",
+   "name": "Excise",
+   "type": "entity"
+  },
+  {
+   "id": 10,
+   "qid": "Q6173448",
+   "name": "Wikipedia:Vital articles/Level/4",
+   "type": "neighbour"
+  },
+  {
+   "id": 11,
+   "qid": "Q867541",
+   "name": "Encyclopædia Britannica 11th edition",
+   "type": "neighbour"
+  },
+  {
+   "id": 12,
+   "qid": "Q211",
+   "name": "Latvia",
+   "type": "neighbour"
+  },
+  {
+   "id": 13,
+   "qid": "Q9072",
+   "name": "Estonian",
+   "type": "neighbour"
+  },
+  {
+   "id": 14,
+   "qid": "Q30",
+   "name": "United States",
+   "type": "neighbour"
+  },
+  {
+   "id": 15,
+   "qid": "Q33",
+   "name": "Finland",
+   "type": "neighbour"
+  },
+  {
+   "id": 16,
+   "qid": "Q38",
+   "name": "Italy",
+   "type": "neighbour"
+  },
+  {
+   "id": 17,
+   "qid": "Q41",
+   "name": "Greece",
+   "type": "neighbour"
+  },
+  {
+   "id": 18,
+   "qid": "Q183",
+   "name": "Germany",
+   "type": "neighbour"
+  },
+  {
+   "id": 19,
+   "qid": "Q219",
+   "name": "Bulgaria",
+   "type": "neighbour"
+  },
+  {
+   "id": 20,
+   "qid": "Q458",
+   "name": "European Union",
+   "type": "neighbour"
+  },
+  {
+   "id": 21,
+   "qid": "Q4916",
+   "name": "Euro",
+   "type": "neighbour"
+  },
+  {
+   "id": 22,
+   "qid": "Q15987490",
+   "name": "1922 Encyclopædia Britannica",
+   "type": "neighbour"
+  },
+  {
+   "id": 23,
+   "qid": "Q19219752",
+   "name": "Meyers Konversations-Lexikon, 4th edition (1885–1890)",
+   "type": "neighbour"
+  },
+  {
+   "id": 24,
+   "qid": "Q57005414",
+   "name": "Eesti 1000",
+   "type": "neighbour"
+  },
+  {
+   "id": 25,
+   "qid": "Q34",
+   "name": "Sweden",
+   "type": "neighbour"
+  },
+  {
+   "id": 26,
+   "qid": "Q545",
+   "name": "Baltic Sea",
+   "type": "neighbour"
+  },
+  {
+   "id": 27,
+   "qid": "Q7270",
+   "name": "Republic",
+   "type": "neighbour"
+  },
+  {
+   "id": 28,
+   "qid": "Q15180",
+   "name": "Soviet Union",
+   "type": "neighbour"
+  },
+  {
+   "id": 29,
+   "qid": "Q14565199",
+   "name": "right",
+   "type": "neighbour"
+  },
+  {
+   "id": 30,
+   "qid": "Q28",
+   "name": "Hungary",
+   "type": "neighbour"
+  },
+  {
+   "id": 31,
+   "qid": "Q35",
+   "name": "Denmark",
+   "type": "neighbour"
+  },
+  {
+   "id": 32,
+   "qid": "Q36",
+   "name": "Poland",
+   "type": "neighbour"
+  },
+  {
+   "id": 33,
+   "qid": "Q46",
+   "name": "Europe",
+   "type": "neighbour"
+  },
+  {
+   "id": 34,
+   "qid": "Q96",
+   "name": "Mexico",
+   "type": "neighbour"
+  },
+  {
+   "id": 35,
+   "qid": "Q148",
+   "name": "China",
+   "type": "neighbour"
+  },
+  {
+   "id": 36,
+   "qid": "Q159",
+   "name": "Russia",
+   "type": "neighbour"
+  },
+  {
+   "id": 37,
+   "qid": "Q212",
+   "name": "Ukraine",
+   "type": "neighbour"
+  },
+  {
+   "id": 38,
+   "qid": "Q218",
+   "name": "Romania",
+   "type": "neighbour"
+  },
+  {
+   "id": 39,
+   "qid": "Q227",
+   "name": "Azerbaijan",
+   "type": "neighbour"
+  },
+  {
+   "id": 40,
+   "qid": "Q230",
+   "name": "Georgia (country)",
+   "type": "neighbour"
+  },
+  {
+   "id": 41,
+   "qid": "Q265",
+   "name": "Uzbekistan",
+   "type": "neighbour"
+  },
+  {
+   "id": 42,
+   "qid": "Q298",
+   "name": "Chile",
+   "type": "neighbour"
+  },
+  {
+   "id": 43,
+   "qid": "Q408",
+   "name": "Australia",
+   "type": "neighbour"
+  },
+  {
+   "id": 44,
+   "qid": "Q668",
+   "name": "India",
+   "type": "neighbour"
+  },
+  {
+   "id": 45,
+   "qid": "Q854",
+   "name": "Sri Lanka",
+   "type": "neighbour"
+  },
+  {
+   "id": 46,
+   "qid": "Q865",
+   "name": "Taiwan",
+   "type": "neighbour"
+  },
+  {
+   "id": 47,
+   "qid": "Q1065",
+   "name": "United Nations",
+   "type": "neighbour"
+  },
+  {
+   "id": 48,
+   "qid": "Q1246",
+   "name": "Kosovo",
+   "type": "neighbour"
+  },
+  {
+   "id": 49,
+   "qid": "Q1770",
+   "name": "Tallinn",
+   "type": "neighbour"
+  },
+  {
+   "id": 50,
+   "qid": "Q6229",
+   "name": "Authoritarianism",
+   "type": "neighbour"
+  },
+  {
+   "id": 51,
+   "qid": "Q6256",
+   "name": "country",
+   "type": "neighbour"
+  },
+  {
+   "id": 52,
+   "qid": "Q6723",
+   "name": "UTC+02:00",
+   "type": "neighbour"
+  },
+  {
+   "id": 53,
+   "qid": "Q6760",
+   "name": "UTC+03:00",
+   "type": "neighbour"
+  },
+  {
+   "id": 54,
+   "qid": "Q7184",
+   "name": "NATO",
+   "type": "neighbour"
+  },
+  {
+   "id": 55,
+   "qid": "Q7737",
+   "name": "Russian language",
+   "type": "neighbour"
+  },
+  {
+   "id": 56,
+   "qid": "Q7809",
+   "name": "UNESCO",
+   "type": "neighbour"
+  },
+  {
+   "id": 57,
+   "qid": "Q7817",
+   "name": "World Health Organization",
+   "type": "neighbour"
+  },
+  {
+   "id": 58,
+   "qid": "Q7825",
+   "name": "World Trade Organization",
+   "type": "neighbour"
+  },
+  {
+   "id": 59,
+   "qid": "Q8475",
+   "name": "Interpol",
+   "type": "neighbour"
+  },
+  {
+   "id": 60,
+   "qid": "Q27",
+   "name": "Republic of Ireland",
+   "type": "neighbour"
+  },
+  {
+   "id": 61,
+   "qid": "Q29",
+   "name": "Spain",
+   "type": "neighbour"
+  },
+  {
+   "id": 62,
+   "qid": "Q31",
+   "name": "Belgium",
+   "type": "neighbour"
+  },
+  {
+   "id": 63,
+   "qid": "Q32",
+   "name": "Luxembourg",
+   "type": "neighbour"
+  },
+  {
+   "id": 64,
+   "qid": "Q37",
+   "name": "Lithuania",
+   "type": "neighbour"
+  },
+  {
+   "id": 65,
+   "qid": "Q40",
+   "name": "Austria",
+   "type": "neighbour"
+  },
+  {
+   "id": 66,
+   "qid": "Q45",
+   "name": "Portugal",
+   "type": "neighbour"
+  },
+  {
+   "id": 67,
+   "qid": "Q55",
+   "name": "Netherlands",
+   "type": "neighbour"
+  },
+  {
+   "id": 68,
+   "qid": "Q142",
+   "name": "France",
+   "type": "neighbour"
+  },
+  {
+   "id": 69,
+   "qid": "Q214",
+   "name": "Slovakia",
+   "type": "neighbour"
+  },
+  {
+   "id": 70,
+   "qid": "Q215",
+   "name": "Slovenia",
+   "type": "neighbour"
+  },
+  {
+   "id": 71,
+   "qid": "Q224",
+   "name": "Croatia",
+   "type": "neighbour"
+  },
+  {
+   "id": 72,
+   "qid": "Q229",
+   "name": "Cyprus",
+   "type": "neighbour"
+  },
+  {
+   "id": 73,
+   "qid": "Q233",
+   "name": "Malta",
+   "type": "neighbour"
+  },
+  {
+   "id": 74,
+   "qid": "Q11146",
+   "name": "Maastricht Treaty",
+   "type": "neighbour"
+  },
+  {
+   "id": 75,
+   "qid": "Q1125321",
+   "name": "currency union",
+   "type": "neighbour"
+  },
+  {
+   "id": 76,
+   "qid": "Q7130479",
+   "name": "Category:Eurozone",
+   "type": "neighbour"
+  },
+  {
+   "id": 77,
+   "qid": "Q15642541",
+   "name": "human-geographic territorial entity",
+   "type": "neighbour"
+  },
+  {
+   "id": 78,
+   "qid": "Q100874038",
+   "name": "economy of Eurozone",
+   "type": "neighbour"
+  },
+  {
+   "id": 79,
+   "qid": "Q869548",
+   "name": "qualified electronic signature",
+   "type": "neighbour"
+  },
+  {
+   "id": 80,
+   "qid": "Q8789",
+   "name": "cryptography",
+   "type": "neighbour"
+  },
+  {
+   "id": 81,
+   "qid": "Q201339",
+   "name": "public-key cryptography",
+   "type": "neighbour"
+  },
+  {
+   "id": 82,
+   "qid": "Q212108",
+   "name": "Authentication",
+   "type": "neighbour"
+  },
+  {
+   "id": 83,
+   "qid": "Q853614",
+   "name": "identifier",
+   "type": "neighbour"
+  },
+  {
+   "id": 84,
+   "qid": "Q1327773",
+   "name": "non-repudiation",
+   "type": "neighbour"
+  },
+  {
+   "id": 85,
+   "qid": "Q1438959",
+   "name": "advanced electronic signature",
+   "type": "neighbour"
+  },
+  {
+   "id": 86,
+   "qid": "Q2835898",
+   "name": "distributed algorithm",
+   "type": "neighbour"
+  },
+  {
+   "id": 87,
+   "qid": "Q15970406",
+   "name": "Category:Digital signature",
+   "type": "neighbour"
+  },
+  {
+   "id": 88,
+   "qid": "Q47482102",
+   "name": "Security Engineering: A Guide to Building Dependable Distributed Systems, 2nd edition",
+   "type": "neighbour"
+  },
+  {
+   "id": 89,
+   "qid": "Q137552198",
+   "name": "cryptologic term",
+   "type": "neighbour"
+  },
+  {
+   "id": 90,
+   "qid": "Q1072012",
+   "name": "internationality",
+   "type": "neighbour"
+  },
+  {
+   "id": 91,
+   "qid": "Q773335",
+   "name": "debt crisis",
+   "type": "neighbour"
+  },
+  {
+   "id": 92,
+   "qid": "Q6402092",
+   "name": "Category:Eurozone crisis",
+   "type": "neighbour"
+  },
+  {
+   "id": 93,
+   "qid": "Q16829027",
+   "name": "Causes of the eurozone crisis",
+   "type": "neighbour"
+  },
+  {
+   "id": 94,
+   "qid": "Q11016",
+   "name": "Technology",
+   "type": "neighbour"
+  },
+  {
+   "id": 95,
+   "qid": "Q31728",
+   "name": "Public administration",
+   "type": "neighbour"
+  },
+  {
+   "id": 96,
+   "qid": "Q207892",
+   "name": "Public law",
+   "type": "neighbour"
+  },
+  {
+   "id": 97,
+   "qid": "Q1327293",
+   "name": "Electronic Legal Transactions",
+   "type": "neighbour"
+  },
+  {
+   "id": 98,
+   "qid": "Q6428475",
+   "name": "Category:E-government",
+   "type": "neighbour"
+  },
+  {
+   "id": 99,
+   "qid": "Q30032134",
+   "name": "electronic governance",
+   "type": "neighbour"
+  },
+  {
+   "id": 100,
+   "qid": "Q41710",
+   "name": "ethnic group",
+   "type": "neighbour"
+  },
+  {
+   "id": 101,
+   "qid": "Q1147273",
+   "name": "Estonians",
+   "type": "neighbour"
+  },
+  {
+   "id": 102,
+   "qid": "Q1341522",
+   "name": "Võros",
+   "type": "neighbour"
+  },
+  {
+   "id": 103,
+   "qid": "Q3745748",
+   "name": "Baltic Finns",
+   "type": "neighbour"
+  },
+  {
+   "id": 104,
+   "qid": "Q6994262",
+   "name": "Category:Estonians",
+   "type": "neighbour"
+  },
+  {
+   "id": 105,
+   "qid": "Q10113811",
+   "name": "Setos",
+   "type": "neighbour"
+  },
+  {
+   "id": 106,
+   "qid": "Q63284758",
+   "name": "Desktop Encyclopedic Dictionary",
+   "type": "neighbour"
+  },
+  {
+   "id": 107,
+   "qid": "Q180",
+   "name": "Wikimedia Foundation",
+   "type": "neighbour"
+  },
+  {
+   "id": 108,
+   "qid": "Q83",
+   "name": "MediaWiki",
+   "type": "neighbour"
+  },
+  {
+   "id": 109,
+   "qid": "Q181",
+   "name": "Jimmy Wales",
+   "type": "neighbour"
+  },
+  {
+   "id": 110,
+   "qid": "Q14075",
+   "name": "free content",
+   "type": "neighbour"
+  },
+  {
+   "id": 111,
+   "qid": "Q166118",
+   "name": "Archive",
+   "type": "neighbour"
+  },
+  {
+   "id": 112,
+   "qid": "Q577729",
+   "name": "Erik Möller",
+   "type": "neighbour"
+  },
+  {
+   "id": 113,
+   "qid": "Q1200258",
+   "name": "Alfred P. Sloan Foundation",
+   "type": "neighbour"
+  },
+  {
+   "id": 114,
+   "qid": "Q1293664",
+   "name": "open content",
+   "type": "neighbour"
+  },
+  {
+   "id": 115,
+   "qid": "Q1574516",
+   "name": "photo library",
+   "type": "neighbour"
+  },
+  {
+   "id": 116,
+   "qid": "Q4182287",
+   "name": "Web search engine",
+   "type": "neighbour"
+  },
+  {
+   "id": 117,
+   "qid": "Q6805382",
+   "name": "MediaCommons",
+   "type": "neighbour"
+  },
+  {
+   "id": 118,
+   "qid": "Q6938433",
+   "name": "Creative Commons CC0 License",
+   "type": "neighbour"
+  },
+  {
+   "id": 119,
+   "qid": "Q12528989",
+   "name": "Wikimedia Commons app",
+   "type": "neighbour"
+  },
+  {
+   "id": 120,
+   "qid": "Q14827288",
+   "name": "Wikimedia project",
+   "type": "neighbour"
+  },
+  {
+   "id": 121,
+   "qid": "Q16354758",
+   "name": "Wikibase",
+   "type": "neighbour"
+  },
+  {
+   "id": 122,
+   "qid": "Q20923490",
+   "name": "multiple languages",
+   "type": "neighbour"
+  },
+  {
+   "id": 123,
+   "qid": "Q21157657",
+   "name": "Commons-tan",
+   "type": "neighbour"
+  },
+  {
+   "id": 124,
+   "qid": "Q22828845",
+   "name": "Wikimedia Commons",
+   "type": "neighbour"
+  },
+  {
+   "id": 125,
+   "qid": "Q33120876",
+   "name": "Wikimedia content project",
+   "type": "neighbour"
+  },
+  {
+   "id": 126,
+   "qid": "Q36509592",
+   "name": "wiki with script conversion",
+   "type": "neighbour"
+  },
+  {
+   "id": 127,
+   "qid": "Q88088423",
+   "name": "copyrighted, dedicated to the public domain by copyright holder",
+   "type": "neighbour"
+  },
+  {
+   "id": 128,
+   "qid": "Q118959068",
+   "name": "Flickr Commons",
+   "type": "neighbour"
+  },
+  {
+   "id": 129,
+   "qid": "Q122759350",
+   "name": "user-generated content platform",
+   "type": "neighbour"
+  },
+  {
+   "id": 130,
+   "qid": "Q126897541",
+   "name": "Wikimedia Commons search",
+   "type": "neighbour"
+  },
+  {
+   "id": 131,
+   "qid": "Q133857269",
+   "name": "Commons contributor",
+   "type": "neighbour"
+  },
+  {
+   "id": 132,
+   "qid": "Q136375263",
+   "name": "Wikimedia multilingual project",
+   "type": "neighbour"
+  },
+  {
+   "id": 133,
+   "qid": "Q140473382",
+   "name": "Category:Wikimedia Commons",
+   "type": "neighbour"
+  },
+  {
+   "id": 134,
+   "qid": "Q140519535",
+   "name": "Open Heritage Companion",
+   "type": "neighbour"
+  },
+  {
+   "id": 135,
+   "qid": "Q130109687",
+   "name": "type of tax",
+   "type": "neighbour"
+  },
+  {
+   "id": 136,
+   "qid": "Q8161",
+   "name": "Tax",
+   "type": "neighbour"
+  },
+  {
+   "id": 137,
+   "qid": "Q926871",
+   "name": "direct tax",
+   "type": "neighbour"
+  },
+  {
+   "id": 138,
+   "qid": "Q8543621",
+   "name": "Category:Income taxes",
+   "type": "neighbour"
+  },
+  {
+   "id": 139,
+   "qid": "Q16082057",
+   "name": "The New Student's Reference Work",
+   "type": "neighbour"
+  },
+  {
+   "id": 140,
+   "qid": "Q123313734",
+   "name": "income",
+   "type": "neighbour"
+  },
+  {
+   "id": 141,
+   "qid": "Q1771708",
+   "name": "indirect tax",
+   "type": "neighbour"
+  },
+  {
+   "id": 142,
+   "qid": "Q2041543",
+   "name": "Otto's encyclopedia",
+   "type": "neighbour"
+  },
+  {
+   "id": 143,
+   "qid": "Q4351853",
+   "name": "consumption tax",
+   "type": "neighbour"
+  },
+  {
+   "id": 144,
+   "qid": "Q8429961",
+   "name": "Category:Excises",
+   "type": "neighbour"
+  },
+  {
+   "id": 145,
+   "qid": "Q13028710",
+   "name": "Belarusian encyclopedia",
+   "type": "neighbour"
+  },
+  {
+   "id": 146,
+   "qid": "Q123560817",
+   "name": "Armenian Soviet Encyclopedia, vol. 1",
+   "type": "neighbour"
+  }
+ ],
+ "edges": [
+  [
+   0,
+   1
+  ],
+  [
+   0,
+   2
+  ],
+  [
+   0,
+   3
+  ],
+  [
+   0,
+   4
+  ],
+  [
+   0,
+   5
+  ],
+  [
+   0,
+   6
+  ],
+  [
+   0,
+   7
+  ],
+  [
+   0,
+   8
+  ],
+  [
+   0,
+   9
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   10
+  ],
+  [
+   1,
+   11
+  ],
+  [
+   1,
+   12
+  ],
+  [
+   1,
+   13
+  ],
+  [
+   1,
+   14
+  ],
+  [
+   1,
+   15
+  ],
+  [
+   1,
+   16
+  ],
+  [
+   1,
+   17
+  ],
+  [
+   1,
+   18
+  ],
+  [
+   1,
+   19
+  ],
+  [
+   1,
+   20
+  ],
+  [
+   1,
+   21
+  ],
+  [
+   1,
+   22
+  ],
+  [
+   1,
+   23
+  ],
+  [
+   1,
+   24
+  ],
+  [
+   1,
+   25
+  ],
+  [
+   1,
+   26
+  ],
+  [
+   1,
+   27
+  ],
+  [
+   1,
+   28
+  ],
+  [
+   1,
+   29
+  ],
+  [
+   1,
+   30
+  ],
+  [
+   1,
+   31
+  ],
+  [
+   1,
+   32
+  ],
+  [
+   1,
+   33
+  ],
+  [
+   1,
+   34
+  ],
+  [
+   1,
+   35
+  ],
+  [
+   1,
+   36
+  ],
+  [
+   1,
+   37
+  ],
+  [
+   1,
+   38
+  ],
+  [
+   1,
+   39
+  ],
+  [
+   1,
+   40
+  ],
+  [
+   1,
+   41
+  ],
+  [
+   1,
+   42
+  ],
+  [
+   1,
+   43
+  ],
+  [
+   1,
+   44
+  ],
+  [
+   1,
+   45
+  ],
+  [
+   1,
+   46
+  ],
+  [
+   1,
+   47
+  ],
+  [
+   1,
+   48
+  ],
+  [
+   1,
+   49
+  ],
+  [
+   1,
+   50
+  ],
+  [
+   1,
+   51
+  ],
+  [
+   1,
+   52
+  ],
+  [
+   1,
+   53
+  ],
+  [
+   1,
+   54
+  ],
+  [
+   1,
+   55
+  ],
+  [
+   1,
+   56
+  ],
+  [
+   1,
+   57
+  ],
+  [
+   1,
+   58
+  ],
+  [
+   1,
+   59
+  ],
+  [
+   2,
+   12
+  ],
+  [
+   2,
+   15
+  ],
+  [
+   2,
+   16
+  ],
+  [
+   2,
+   17
+  ],
+  [
+   2,
+   18
+  ],
+  [
+   2,
+   19
+  ],
+  [
+   2,
+   21
+  ],
+  [
+   2,
+   60
+  ],
+  [
+   2,
+   61
+  ],
+  [
+   2,
+   62
+  ],
+  [
+   2,
+   63
+  ],
+  [
+   2,
+   64
+  ],
+  [
+   2,
+   65
+  ],
+  [
+   2,
+   66
+  ],
+  [
+   2,
+   67
+  ],
+  [
+   2,
+   68
+  ],
+  [
+   2,
+   69
+  ],
+  [
+   2,
+   70
+  ],
+  [
+   2,
+   71
+  ],
+  [
+   2,
+   72
+  ],
+  [
+   2,
+   73
+  ],
+  [
+   2,
+   74
+  ],
+  [
+   2,
+   75
+  ],
+  [
+   2,
+   76
+  ],
+  [
+   2,
+   77
+  ],
+  [
+   2,
+   78
+  ],
+  [
+   3,
+   79
+  ],
+  [
+   3,
+   80
+  ],
+  [
+   3,
+   81
+  ],
+  [
+   3,
+   82
+  ],
+  [
+   3,
+   83
+  ],
+  [
+   3,
+   84
+  ],
+  [
+   3,
+   85
+  ],
+  [
+   3,
+   86
+  ],
+  [
+   3,
+   87
+  ],
+  [
+   3,
+   88
+  ],
+  [
+   3,
+   89
+  ],
+  [
+   4,
+   10
+  ],
+  [
+   4,
+   20
+  ],
+  [
+   4,
+   90
+  ],
+  [
+   4,
+   91
+  ],
+  [
+   4,
+   92
+  ],
+  [
+   4,
+   93
+  ],
+  [
+   5,
+   10
+  ],
+  [
+   5,
+   94
+  ],
+  [
+   5,
+   95
+  ],
+  [
+   5,
+   96
+  ],
+  [
+   5,
+   97
+  ],
+  [
+   5,
+   98
+  ],
+  [
+   5,
+   99
+  ],
+  [
+   6,
+   13
+  ],
+  [
+   6,
+   23
+  ],
+  [
+   6,
+   24
+  ],
+  [
+   6,
+   100
+  ],
+  [
+   6,
+   101
+  ],
+  [
+   6,
+   102
+  ],
+  [
+   6,
+   103
+  ],
+  [
+   6,
+   104
+  ],
+  [
+   6,
+   105
+  ],
+  [
+   6,
+   106
+  ],
+  [
+   7,
+   14
+  ],
+  [
+   7,
+   90
+  ],
+  [
+   7,
+   107
+  ],
+  [
+   7,
+   108
+  ],
+  [
+   7,
+   109
+  ],
+  [
+   7,
+   110
+  ],
+  [
+   7,
+   111
+  ],
+  [
+   7,
+   112
+  ],
+  [
+   7,
+   113
+  ],
+  [
+   7,
+   114
+  ],
+  [
+   7,
+   115
+  ],
+  [
+   7,
+   116
+  ],
+  [
+   7,
+   117
+  ],
+  [
+   7,
+   118
+  ],
+  [
+   7,
+   119
+  ],
+  [
+   7,
+   120
+  ],
+  [
+   7,
+   121
+  ],
+  [
+   7,
+   122
+  ],
+  [
+   7,
+   123
+  ],
+  [
+   7,
+   124
+  ],
+  [
+   7,
+   125
+  ],
+  [
+   7,
+   126
+  ],
+  [
+   7,
+   127
+  ],
+  [
+   7,
+   128
+  ],
+  [
+   7,
+   129
+  ],
+  [
+   7,
+   130
+  ],
+  [
+   7,
+   131
+  ],
+  [
+   7,
+   132
+  ],
+  [
+   7,
+   133
+  ],
+  [
+   7,
+   134
+  ],
+  [
+   8,
+   10
+  ],
+  [
+   8,
+   11
+  ],
+  [
+   8,
+   22
+  ],
+  [
+   8,
+   135
+  ],
+  [
+   8,
+   136
+  ],
+  [
+   8,
+   137
+  ],
+  [
+   8,
+   138
+  ],
+  [
+   8,
+   139
+  ],
+  [
+   8,
+   140
+  ],
+  [
+   9,
+   11
+  ],
+  [
+   9,
+   135
+  ],
+  [
+   9,
+   141
+  ],
+  [
+   9,
+   142
+  ],
+  [
+   9,
+   143
+  ],
+  [
+   9,
+   144
+  ],
+  [
+   9,
+   145
+  ],
+  [
+   9,
+   146
+  ]
+ ]
+}
